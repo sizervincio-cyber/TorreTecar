@@ -382,10 +382,10 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       <div class="metric" style="border-left-color:#2563eb"><span>Potencial de expansão</span><b>{{fmtInt(msBase.potencial)}}</b><small style="color:var(--muted)">emplacamentos ao share da AOP</small></div>
     </div>
     <div class="grid12">
-      <div class="panel span3"><div class="panelhead"><div><h3>Cobertura territorial</h3><p>Municípios com mercado ativo. Clique para filtrar a tabela.</p></div></div><div class="chartbox small"><canvas id="msDonCob" role="img" aria-label="Rosca: municípios com e sem Mercedes-Benz"></canvas></div></div>
-      <div class="panel span3"><div class="panelhead"><div><h3>Onde está o mercado</h3><p>Emplacamentos nos municípios com e sem MBB.</p></div></div><div class="chartbox small"><canvas id="msDonMerc" role="img" aria-label="Rosca: volume nos municípios com e sem Mercedes-Benz"></canvas></div></div>
-      <div class="panel span3"><div class="panelhead"><div><h3>Market share · veículos</h3><p>Clique numa marca para vê-la na tabela.</p></div></div><div class="chartbox small"><canvas id="msDonVol" role="img" aria-label="Rosca: participação por marca em veículos"></canvas></div></div>
-      <div class="panel span3"><div class="panelhead"><div><h3>Market share · clientes</h3><p>Clientes únicos por marca (um cliente pode comprar mais de uma).</p></div></div><div class="chartbox small"><canvas id="msDonCli" role="img" aria-label="Rosca: participação por marca em clientes únicos"></canvas></div></div>
+      <div class="panel span3"><div class="panelhead"><div><h3>Cobertura territorial</h3><p>Municípios com mercado ativo. Clique para filtrar a tabela.</p></div></div><div class="chartbox" style="height:330px"><canvas id="msDonCob" role="img" aria-label="Rosca: municípios com e sem Mercedes-Benz"></canvas></div></div>
+      <div class="panel span3"><div class="panelhead"><div><h3>Onde está o mercado</h3><p>Emplacamentos nos municípios com e sem MBB.</p></div></div><div class="chartbox" style="height:330px"><canvas id="msDonMerc" role="img" aria-label="Rosca: volume nos municípios com e sem Mercedes-Benz"></canvas></div></div>
+      <div class="panel span3"><div class="panelhead"><div><h3>Market share · veículos</h3><p>Emplacamentos e % do mercado por marca. Clique numa marca para vê-la na tabela.</p></div></div><div class="chartbox" style="height:330px"><canvas id="msDonVol" role="img" aria-label="Rosca: participação por marca em veículos"></canvas></div></div>
+      <div class="panel span3"><div class="panelhead"><div><h3>Market share · clientes</h3><p>% = clientes da marca ÷ clientes únicos. Um cliente pode comprar mais de uma marca, então a soma passa de 100%.</p></div></div><div class="chartbox" style="height:330px"><canvas id="msDonCli" role="img" aria-label="Rosca: participação por marca em clientes únicos"></canvas></div></div>
 
       <div class="panel span7"><div class="panelhead"><div><h3>Mapa por município</h3><p>Malha municipal do IBGE. Passe o mouse para os números e clique num município para o detalhe.</p></div>
         <div class="panelactions"><div class="seg"><button :class="{on:msMapMode==='presenca'}" @click="msMapMode='presenca';renderPage()">Presença MBB</button><button :class="{on:msMapMode==='share'}" @click="msMapMode='share';renderPage()">Share MBB</button><button :class="{on:msMapMode==='lider'}" @click="msMapMode='lider';renderPage()">Marca líder</button></div></div></div>
@@ -1600,7 +1600,7 @@ computed:{
   list.sort((a,b)=>b.vol-a.vol);
   const com=list.filter(m=>m.mb>0),sem=list.filter(m=>m.mb===0);const semCli=new Set();for(const m of sem)for(const id of m.cli)semCli.add(id);
   const total=recs.length;
-  const brandArr=Object.entries(brands).map(([b,x])=>({brand:b,vol:x.vol,share:safeDiv(x.vol,total),cli:x.cli.size,shareCli:safeDiv(x.cli.size,allCli.size)})).sort((a,b)=>b.vol-a.vol);
+  const brandArr=Object.entries(brands).map(([b,x])=>({brand:b,vol:x.vol,share:safeDiv(x.vol,total),cli:x.cli.size,ids:x.cli,shareCli:safeDiv(x.cli.size,allCli.size)})).sort((a,b)=>b.vol-a.vol);
   const semVol=sem.reduce((a,m)=>a+m.vol,0);
   const semBrands={};for(const m of sem)for(const [b,x] of Object.entries(m.brands))semBrands[b]=(semBrands[b]||0)+x.vol;
   return {exMb,list,com,sem,total,mb:mbTot,cli:allCli.size,mbCli:mbCli.size,pf,brandArr,semVol,semCli:semCli.size,
@@ -1948,17 +1948,23 @@ if(this.page==='leads')this.loadLeads();if(this.page==='precos'){if(!this.precos
  msSetPres(v){this.msPres=this.msPres===v?'todos':v},
  msSetBrand(b){this.msBrand=this.msBrand===b?null:b},
  msSelect(m){this.msSel=this.msSel===m.key?null:m.key;const map=LIB.leafletMap;if(map&&m.coord&&this.msSel){try{map.setView(m.coord,Math.max(map.getZoom(),8.5))}catch(e){}}},
- renderMs(){const d=this.msBase,def=this.chartDefaults();
-  const don=(id,labels,data,colors,onPick,fmt)=>this.chart(id,{type:'doughnut',data:{labels,datasets:[{data,backgroundColor:colors,borderColor:'#fff',borderWidth:2}]},
-   options:{...def,cutout:'62%',scales:{x:{display:false},y:{display:false}},onClick:(e,els)=>{if(els.length&&onPick)onPick(els[0].index)},onHover:(e,els)=>{if(e.native)e.native.target.style.cursor=els.length&&onPick?'pointer':'default'},
-    plugins:{...def.plugins,legend:{position:'bottom',labels:{...def.plugins.legend.labels,padding:8}},tooltip:{...def.plugins.tooltip,callbacks:{label:c=>`${c.label}: ${fmt(c.raw)} (${this.fmtPct(safeDiv(c.raw,data.reduce((a,b)=>a+b,0)))})`}}}}});
-  const fi=v=>this.fmtInt(v);
-  don('msDonCob',['Com Mercedes-Benz','Sem Mercedes-Benz'],[d.com.length,d.sem.length],['#12805c','#d64541'],i=>this.msSetPres(i===0?'com':'sem'),v=>fi(v)+' municípios');
-  don('msDonMerc',['Municípios com MBB','Municípios sem MBB'],[d.comVol,d.semVol],['#12805c','#d64541'],i=>this.msSetPres(i===0?'com':'sem'),v=>fi(v)+' emplacamentos');
+ renderMs(){const d=this.msBase,def=this.chartDefaults();const fi=v=>this.fmtInt(v),fp=v=>this.fmtPct(v);
+  /* rosca com volume e % na legenda e no tooltip; texto opcional no centro */
+  const don=(id,nomes,data,pcts,colors,onPick,unid,centro)=>{const labels=nomes.map((n,i)=>`${n} · ${fi(data[i])} (${fp(pcts[i])})`);
+   return this.chart(id,{type:'doughnut',data:{labels,datasets:[{data,backgroundColor:colors,borderColor:'#fff',borderWidth:2}]},
+   plugins:[{id:'msCentro',afterDraw:ch=>{if(!centro)return;const a=ch.chartArea,cx=(a.left+a.right)/2,cy=(a.top+a.bottom)/2,c=ch.ctx;c.save();c.textAlign='center';c.textBaseline='middle';
+     c.fillStyle='#101828';c.font='700 18px Inter,Segoe UI,system-ui,sans-serif';c.fillText(centro[0],cx,cy-7);c.fillStyle='#667085';c.font='500 10px Inter,Segoe UI,system-ui,sans-serif';c.fillText(centro[1],cx,cy+11);c.restore()}}],
+   options:{...def,cutout:'64%',scales:{x:{display:false},y:{display:false}},onClick:(e,els)=>{if(els.length&&onPick)onPick(els[0].index)},onHover:(e,els)=>{if(e.native)e.native.target.style.cursor=els.length&&onPick?'pointer':'default'},
+    plugins:{...def.plugins,legend:{position:'bottom',labels:{...def.plugins.legend.labels,padding:6,font:{size:10.5}}},tooltip:{...def.plugins.tooltip,callbacks:{label:c=>`${nomes[c.dataIndex]}: ${fi(data[c.dataIndex])} ${unid} (${fp(pcts[c.dataIndex])})`}}}}})};
+  const nMun=d.list.length||1;
+  don('msDonCob',['Com MBB','Sem MBB'],[d.com.length,d.sem.length],[d.com.length/nMun,d.sem.length/nMun],['#12805c','#d64541'],i=>this.msSetPres(i===0?'com':'sem'),'municípios',[fp(d.com.length/nMun),'cobertura']);
+  don('msDonMerc',['Munic. com MBB','Munic. sem MBB'],[d.comVol,d.semVol],[d.comVol/(d.total||1),d.semVol/(d.total||1)],['#12805c','#d64541'],i=>this.msSetPres(i===0?'com':'sem'),'emplacamentos',[fp(d.semVol/(d.total||1)),'fora do alcance MBB']);
   const top=d.brandArr.slice(0,6),resto=d.brandArr.slice(6);
-  const lab=[...top.map(x=>x.brand),...(resto.length?['Outras']:[])],cor=[...top.map(x=>this.brandColor(x.brand)),...(resto.length?['#cbd5e1']:[])];
-  don('msDonVol',lab,[...top.map(x=>x.vol),...(resto.length?[resto.reduce((a,x)=>a+x.vol,0)]:[])],cor,i=>{if(top[i])this.msSetBrand(top[i].brand)},v=>fi(v)+' emplacamentos');
-  don('msDonCli',lab,[...top.map(x=>x.cli),...(resto.length?[resto.reduce((a,x)=>a+x.cli,0)]:[])],cor,i=>{if(top[i])this.msSetBrand(top[i].brand)},v=>fi(v)+' clientes');
+  const nomes=[...top.map(x=>x.brand),...(resto.length?['Outras']:[])],cor=[...top.map(x=>this.brandColor(x.brand)),...(resto.length?['#cbd5e1']:[])];
+  const restoVol=resto.reduce((a,x)=>a+x.vol,0);const uni=new Set();for(const x of resto)for(const id of x.ids)uni.add(id);
+  const mbB=d.brandArr.find(x=>x.brand==='M.BENZ')||{share:0,shareCli:0};
+  don('msDonVol',nomes,[...top.map(x=>x.vol),...(resto.length?[restoVol]:[])],[...top.map(x=>x.share),...(resto.length?[restoVol/(d.total||1)]:[])],cor,i=>{if(top[i])this.msSetBrand(top[i].brand)},'emplacamentos',[fp(mbB.share),'Mercedes-Benz']);
+  don('msDonCli',nomes,[...top.map(x=>x.cli),...(resto.length?[uni.size]:[])],[...top.map(x=>x.shareCli),...(resto.length?[uni.size/(d.cli||1)]:[])],cor,i=>{if(top[i])this.msSetBrand(top[i].brand)},'clientes',[fp(mbB.shareCli),'Mercedes-Benz']);
   if(!window.L)return;const el=document.getElementById('msMap');if(!el)return;const seq=LIB.renderSeq;
   LIB.leafletMap=L.map(el,{zoomControl:true,zoomSnap:.25,attributionControl:true}).setView([-14.5,-49.5],6);const map=LIB.leafletMap;
   map.attributionControl.setPrefix(false);map.attributionControl.addAttribution('Municípios: IBGE');

@@ -96,3 +96,8 @@ def test_layout_do_modulo_35_nao_estoura_a_largura():
     assert ".table.mscompact{min-width:0;width:100%}" in TORRE
     assert ".msstrip{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}" in TORRE
     assert "width:min(372px,calc(100vw - 12px))" in TORRE
+
+
+def test_roscas_mostram_volume_e_percentual():
+    assert "const labels=nomes.map((n,i)=>`${n} · ${fi(data[i])} (${fp(pcts[i])})`)" in TORRE
+    assert "id:'msCentro'" in TORRE
