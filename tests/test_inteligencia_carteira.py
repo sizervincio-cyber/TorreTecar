@@ -31,7 +31,7 @@ def test_emplacamentos_por_regiao_e_pagina_nativa_com_os_filtros_da_torre():
     assert "if(this.page==='crm_emplacamentos')this.renderMs();" in TORRE
     # base = this.filtered (os filtros do painel) e cliente único = id do cliente da Torre, sem PF não identificada
     assert "msBase(){const idx=this.customerByRecordKey,recs=this.filtered;" in TORRE
-    assert "return (id&&id!==PF_AGG_ID)?id:null" in TORRE
+    assert "if(r.docType==='FISICA')return 'PFV:'+r.key" in TORRE  # PF = 1 cliente por caminhão
     for canvas in ("msDonCob", "msDonMerc", "msDonVol", "msDonCli", "msMap"):
         assert f'id="{canvas}"' in TORRE
     # cobertura territorial e market share aparecem separados
@@ -78,8 +78,8 @@ def test_mapa_por_poligono_municipal_e_nao_por_pontos():
         assert f"msMapMode==='{modo}'" in TORRE
 
 
-def test_pessoa_fisica_aparece_separada_na_contagem_de_clientes():
-    # CPF e nome vêm mascarados: PF não entra em clientes únicos, mas aparece ao lado (+N PF) e o share de clientes vira "—"
-    assert "else{pf++;if(r.docType==='FISICA')m.pf++;else m.nd++}" in TORRE
-    assert "+{{fmtInt(m.pf)}} PF" in TORRE
-    assert "{{m.nCli?fmtPct(m.shareCli):'—'}}" in TORRE
+def test_pessoa_fisica_conta_um_cliente_por_caminhao():
+    # CPF e nome vêm mascarados: no módulo 35 cada caminhão de PF é um cliente; sem proprietário fica fora e aparece ao lado
+    assert "if(r.docType==='FISICA')return 'PFV:'+r.key" in TORRE
+    assert "else{pf++;m.nd++}if(r.docType==='FISICA')m.pf++}" in TORRE
+    assert "+{{fmtInt(m.nd)}} sem proprietário" in TORRE
