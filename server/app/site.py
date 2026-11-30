@@ -13,7 +13,7 @@ from pathlib import Path
 _PAGINAS = [
     r"Analitycmbb\.html", r"gestao-tecar\.html", r"fenatran\.html", r"tco-simulador\.html", r"trucktest\.html", r"simule\.html",
     r"trucktest-[\w-]+\.(js|json|xlsx)", r"LOGO\.png", r"ASSETS/[\w./ -]+\.(png|jpe?g|webp|svg)",
-    r"Analityc share/capa\.(jpg|png|webp)",
+    r"Analityc share/capa\.(jpg|png|webp)", r"ASSETS/geo/[\w.-]+\.json",  # malha municipal IBGE (geometria pública)
 ]
 # Dados comerciais (todos os perfis menos 'simulacao').
 _DADOS = [

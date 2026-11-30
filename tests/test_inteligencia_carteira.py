@@ -64,3 +64,15 @@ def test_coordenadas_dos_municipios_das_aops():
 def test_pagina_do_crm_fora_do_repositorio():
     assert not (ROOT / "inteligencia-carteira.html").exists()
     assert site.classifica("cobertura-territorial.html") == "dados"
+
+
+def test_mapa_por_poligono_municipal_e_nao_por_pontos():
+    i = TORRE.index(" renderMs(){")
+    j = TORRE.index(" renderTerritory(){", i)
+    trecho = TORRE[i:j]
+    assert "fetch('ASSETS/geo/municipios_go_to_mt_df.json')" in trecho and "L.geoJSON(" in trecho
+    assert "circleMarker" not in trecho
+    assert (ROOT / "ASSETS" / "geo" / "municipios_go_to_mt_df.json").exists()
+    assert site.classifica("ASSETS/geo/municipios_go_to_mt_df.json") == "pagina"
+    for modo in ("presenca", "share", "lider"):
+        assert f"msMapMode==='{modo}'" in TORRE
