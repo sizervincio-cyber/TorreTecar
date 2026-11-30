@@ -83,3 +83,16 @@ def test_pessoa_fisica_conta_um_cliente_por_caminhao():
     assert "if(r.docType==='FISICA')return 'PFV:'+r.key" in TORRE
     assert "else{pf++;m.nd++}if(r.docType==='FISICA')m.pf++}" in TORRE
     assert "+{{fmtInt(m.nd)}} sem proprietário" in TORRE
+
+
+def test_detalhe_do_municipio_lista_clientes_por_marca():
+    assert "msSelClientes(){" in TORRE and 'v-for="g in msSelClientes"' in TORRE
+    assert "Pessoas físicas (CPF mascarado; 1 por caminhão)" in TORRE  # PF nunca aparece com nome
+    assert "ex-MBB" in TORRE
+
+
+def test_layout_do_modulo_35_nao_estoura_a_largura():
+    # tabela compacta do detalhe encolhe no painel; faixas de indicadores quebram linha; filtro lateral cabe na janela
+    assert ".table.mscompact{min-width:0;width:100%}" in TORRE
+    assert ".msstrip{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}" in TORRE
+    assert "width:min(372px,calc(100vw - 12px))" in TORRE
