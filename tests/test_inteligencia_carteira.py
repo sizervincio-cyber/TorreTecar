@@ -21,7 +21,7 @@ def test_menu_carteira_sem_o_modulo_do_crm():
     assert "id:'carteira'" in grupo
     assert "crm_atendimento" not in grupo, "módulo 34 (CRM) deve ficar oculto"
     assert "id:'crm_emplacamentos',label:'Emplacamentos por região'" in grupo
-    assert "id:'crm_cobertura',label:'Cobertura territorial (AOP)'" in grupo
+    assert "crm_cobertura" not in grupo  # 36 foi para Governança
     # implementação preservada: o link antigo cai no 35
     assert "if(p==='crm_atendimento')p='crm_emplacamentos'" in TORRE
 
@@ -31,7 +31,7 @@ def test_emplacamentos_por_regiao_e_pagina_nativa_com_os_filtros_da_torre():
     assert "if(this.page==='crm_emplacamentos')this.renderMs();" in TORRE
     # base = this.filtered (os filtros do painel) e cliente único = id do cliente da Torre, sem PF não identificada
     assert "msBase(){const idx=this.customerByRecordKey,recs=this.filtered;" in TORRE
-    assert "if(r.docType==='FISICA')return 'PFV:'+r.key" in TORRE  # PF = 1 cliente por caminhão
+    assert "`PF:${r.key}`" in TORRE and "function isPfMasc(id)" in TORRE  # PF = 1 cliente por caminhão
     for canvas in ("msDonCob", "msDonVol", "msDonCli", "msMap"):
         assert f'id="{canvas}"' in TORRE
     # cobertura territorial e market share aparecem separados
@@ -80,7 +80,7 @@ def test_mapa_por_poligono_municipal_e_nao_por_pontos():
 
 def test_pessoa_fisica_conta_um_cliente_por_caminhao():
     # CPF e nome vêm mascarados: no módulo 35 cada caminhão de PF é um cliente; sem proprietário fica fora e aparece ao lado
-    assert "if(r.docType==='FISICA')return 'PFV:'+r.key" in TORRE
+    assert "`PF:${r.key}`" in TORRE and "function isPfMasc(id)" in TORRE
     assert "else{pf++;m.nd++}if(r.docType==='FISICA')m.pf++}" in TORRE
     assert "+{{fmtInt(m.nd)}} sem proprietário" in TORRE
 
@@ -110,3 +110,11 @@ def test_cards_de_cobertura_e_mercado_integrados():
     assert "msSetPresTo(v){this.msPres=v;nextTick(()=>this.renderMsCharts())}" in TORRE
     assert "Restaurar visão geral" in TORRE
     assert "Potencial não explorado" in TORRE
+
+
+def test_governanca_no_fim_do_menu_com_os_modulos_de_apoio():
+    nav = re.search(r"navGroups:\[(.*?)\]\}\]", TORRE).group(1)
+    gov = re.search(r"\{name:'Governança',sep:true,items:\[(.*?)\]\}$", nav + "]}").group(1)
+    for ident in ("importacoes", "regras", "crm_cobertura", "graph", "sensibilidade", "quality", "leads", "fenatran"):
+        assert f"id:'{ident}'" in gov, ident
+    assert nav.rstrip("]}").rfind("Governança") > nav.find("Gestão")
