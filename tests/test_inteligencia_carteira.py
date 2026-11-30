@@ -20,6 +20,7 @@ def test_menu_carteira_tem_os_dois_motores():
     assert "id:'carteira'" in grupo
     assert "id:'crm_atendimento',label:'Atendimento da carteira'" in grupo
     assert "id:'crm_emplacamentos',label:'Emplacamentos por região'" in grupo
+    assert "id:'crm_cobertura',label:'Cobertura territorial (AOP)'" in grupo
     assert "crm_atendimento:['Atendimento da carteira'" in TORRE and "crm_emplacamentos:['Emplacamentos por região'" in TORRE
 
 
@@ -33,7 +34,8 @@ def test_modulo_abre_a_pagina_na_analise_escolhida():
 
 def test_versao_publica_mostra_aviso_com_link_da_torre_com_login():
     # no GitHub Pages (sem servidor) a página com dados do CRM não existe: aviso + link para a Torre com login, nunca 404
-    assert "if(!window.TORRE_SERVER){const url=TORRE_LOGIN_URL+'inteligencia-carteira.html#'+qual" in TORRE
+    assert "const arq=this.page==='crm_cobertura'?'cobertura-territorial.html':'inteligencia-carteira.html#'+qual;" in TORRE
+    assert "if(!window.TORRE_SERVER){const url=TORRE_LOGIN_URL+arq;" in TORRE
     assert re.search(r"const TORRE_LOGIN_URL='https://[^']+/'", TORRE)
     assert 'id="ciAbrir"' in TORRE
 
@@ -42,6 +44,7 @@ def test_servidor_entrega_como_dado_comercial():
     # dado comercial: qualquer perfil logado menos 'simulacao' (bloqueio feito em main.py para tipo 'dados')
     assert site.classifica("inteligencia-carteira.html") == "dados"
     assert site.classifica("../inteligencia-carteira.html") is None
+    assert site.classifica("cobertura-territorial.html") == "dados"
 
 
 @pytest.mark.skipif(not PAGINA.exists(), reason="página gerada fora do repositório")
