@@ -32,7 +32,7 @@ def test_emplacamentos_por_regiao_e_pagina_nativa_com_os_filtros_da_torre():
     # base = this.filtered (os filtros do painel) e cliente único = id do cliente da Torre, sem PF não identificada
     assert "msBase(){const idx=this.customerByRecordKey,recs=this.filtered;" in TORRE
     assert "if(r.docType==='FISICA')return 'PFV:'+r.key" in TORRE  # PF = 1 cliente por caminhão
-    for canvas in ("msDonCob", "msDonMerc", "msDonVol", "msDonCli", "msMap"):
+    for canvas in ("msDonCob", "msDonVol", "msDonCli", "msMap"):
         assert f'id="{canvas}"' in TORRE
     # cobertura territorial e market share aparecem separados
     assert "Cobertura territorial</span>" in TORRE and "Market share · veículos</span>" in TORRE and "Market share · clientes</span>" in TORRE
@@ -101,3 +101,12 @@ def test_layout_do_modulo_35_nao_estoura_a_largura():
 def test_roscas_mostram_volume_e_percentual():
     assert "const labels=nomes.map((n,i)=>`${n} · ${fi(data[i])} (${fp(pcts[i])})`)" in TORRE
     assert "id:'msCentro'" in TORRE
+
+
+def test_cards_de_cobertura_e_mercado_integrados():
+    # grupos com/sem MBB com municípios, clientes e emplacamentos; card do mercado segue a seleção
+    assert "msGrupos(){" in TORRE and "msMercado(){" in TORRE
+    assert 'v-for="g in msGrupos"' in TORRE and 'v-for="sg in msMercado.segs"' in TORRE
+    assert "msSetPresTo(v){this.msPres=v;nextTick(()=>this.renderMsCharts())}" in TORRE
+    assert "Restaurar visão geral" in TORRE
+    assert "Potencial não explorado" in TORRE
