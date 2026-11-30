@@ -76,3 +76,10 @@ def test_mapa_por_poligono_municipal_e_nao_por_pontos():
     assert site.classifica("ASSETS/geo/municipios_go_to_mt_df.json") == "pagina"
     for modo in ("presenca", "share", "lider"):
         assert f"msMapMode==='{modo}'" in TORRE
+
+
+def test_pessoa_fisica_aparece_separada_na_contagem_de_clientes():
+    # CPF e nome vêm mascarados: PF não entra em clientes únicos, mas aparece ao lado (+N PF) e o share de clientes vira "—"
+    assert "else{pf++;if(r.docType==='FISICA')m.pf++;else m.nd++}" in TORRE
+    assert "+{{fmtInt(m.pf)}} PF" in TORRE
+    assert "{{m.nCli?fmtPct(m.shareCli):'—'}}" in TORRE
