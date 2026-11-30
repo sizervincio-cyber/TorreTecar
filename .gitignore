@@ -40,3 +40,5 @@ deploy/ssh/
 # Dados comerciais privados (Preço Fenatran: CSV, manifesto, PDFs e snapshot) - NUNCA versionar
 dados_privados/
 
+# Inteligência de carteira (CRM): nunca versionar
+inteligencia-carteira.html

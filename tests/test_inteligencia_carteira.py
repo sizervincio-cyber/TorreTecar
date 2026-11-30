@@ -1,54 +1,66 @@
-"""Módulo Inteligência de carteira: menu Carteira da Torre, servidor e privacidade da página gerada.
+"""Menu Carteira da Torre: 34 oculto (dados do CRM), 35 nativo (market share e cobertura por município), 36 em iframe.
 
-A página (inteligencia-carteira.html) é gerada fora do repositório a partir do export do CRM; os testes dela só rodam
-quando o arquivo existe no checkout.
+O 35 usa só os emplacamentos já carregados na Torre e os filtros do painel; nenhum dado do CRM.
+A página antiga inteligencia-carteira.html (com dados do CRM) não fica mais no repositório.
 """
 import re
 from pathlib import Path
-
-import pytest
 
 from server.app import site
 
 ROOT = Path(__file__).resolve().parents[1]
 TORRE = (ROOT / "Analitycmbb.html").read_text(encoding="utf-8")
-PAGINA = ROOT / "inteligencia-carteira.html"
 
 
-def test_menu_carteira_tem_os_dois_motores():
-    grupo = re.search(r"\{name:'Carteira',items:\[(.*?)\]\}", TORRE).group(1)
+def _grupo_carteira():
+    return re.search(r"\{name:'Carteira',items:\[(.*?)\]\}", TORRE).group(1)
+
+
+def test_menu_carteira_sem_o_modulo_do_crm():
+    grupo = _grupo_carteira()
     assert "id:'carteira'" in grupo
-    assert "id:'crm_atendimento',label:'Atendimento da carteira'" in grupo
+    assert "crm_atendimento" not in grupo, "módulo 34 (CRM) deve ficar oculto"
     assert "id:'crm_emplacamentos',label:'Emplacamentos por região'" in grupo
     assert "id:'crm_cobertura',label:'Cobertura territorial (AOP)'" in grupo
-    assert "crm_atendimento:['Atendimento da carteira'" in TORRE and "crm_emplacamentos:['Emplacamentos por região'" in TORRE
+    # implementação preservada: o link antigo cai no 35
+    assert "if(p==='crm_atendimento')p='crm_emplacamentos'" in TORRE
 
 
-def test_modulo_abre_a_pagina_na_analise_escolhida():
+def test_emplacamentos_por_regiao_e_pagina_nativa_com_os_filtros_da_torre():
+    assert "<template v-if=\"page==='crm_emplacamentos'\">" in TORRE
+    assert "if(this.page==='crm_emplacamentos')this.renderMs();" in TORRE
+    # base = this.filtered (os filtros do painel) e cliente único = id do cliente da Torre, sem PF não identificada
+    assert "msBase(){const idx=this.customerByRecordKey,recs=this.filtered;" in TORRE
+    assert "return (id&&id!==PF_AGG_ID)?id:null" in TORRE
+    for canvas in ("msDonCob", "msDonMerc", "msDonVol", "msDonCli", "msMap"):
+        assert f'id="{canvas}"' in TORRE
+    # cobertura territorial e market share aparecem separados
+    assert "Cobertura territorial</span>" in TORRE and "Market share · veículos</span>" in TORRE and "Market share · clientes</span>" in TORRE
+    # nada do CRM no módulo
+    i = TORRE.index("<template v-if=\"page==='crm_emplacamentos'\">")
+    j = TORRE.index("<!-- TERRITORIO -->", i)
+    trecho = TORRE[i:j]
+    for campo in ("responsavel", "part.", "obsOf", "profile", "mbbMacro"):
+        assert campo not in trecho, campo
+
+
+def test_ordenacao_usa_o_padrao_table_cols():
+    assert '"ms1": {"var": "m"' in TORRE and '"ms2": {"var": "m"' in TORRE
+    assert "tabelaOrdenada(msRows,'ms1')" in TORRE and "tabelaOrdenada(msOport,'ms2')" in TORRE
+
+
+def test_iframe_so_para_a_cobertura_territorial():
     assert '<div id="ciModule" hidden>' in TORRE and '<iframe id="ciFrame"' in TORRE
-    assert "#ciModule[hidden]{display:none}" in TORRE
-    assert "ciVoltaPara:'home'" in TORRE
-    assert "'inteligencia-carteira.html#'+qual" in TORRE
-    assert "this.page==='crm_emplacamentos'?'emplacamentos':'cobertura'" in TORRE
-
-
-def test_os_tres_modulos_abrem_tambem_no_github_pages():
-    assert "const arq=this.page==='crm_cobertura'?'cobertura-territorial.html':'inteligencia-carteira.html#'+qual;" in TORRE
+    assert "if(_ci){const on=this.page==='crm_cobertura';_ci.hidden=!on;" in TORRE
     assert "TORRE_LOGIN_URL+arq" not in TORRE
-    assert 'id="ciAbrir"' in TORRE
 
 
-def test_servidor_entrega_como_dado_comercial():
-    # dado comercial: qualquer perfil logado menos 'simulacao' (bloqueio feito em main.py para tipo 'dados')
-    assert site.classifica("inteligencia-carteira.html") == "dados"
-    assert site.classifica("../inteligencia-carteira.html") is None
+def test_coordenadas_dos_municipios_das_aops():
+    coords = re.search(r"MUNI_COORDS=(\{.*?\});", TORRE).group(1)
+    for k in ("PIUM|TO", "ORIZONA|GO", "SAO FELIX DO ARAGUAIA|MT", "POXOREO|MT", "SAO VALERIO DA NATIVIDADE|TO"):
+        assert f'"{k}"' in coords, k
+
+
+def test_pagina_do_crm_fora_do_repositorio():
+    assert not (ROOT / "inteligencia-carteira.html").exists()
     assert site.classifica("cobertura-territorial.html") == "dados"
-
-
-@pytest.mark.skipif(not PAGINA.exists(), reason="página gerada fora do repositório")
-def test_pagina_tem_as_duas_analises_e_nenhum_dado_pessoal():
-    html = PAGINA.read_text(encoding="utf-8")
-    assert 'SRC["cobertura"]=' in html and 'SRC["emplacamentos"]=' in html
-    assert not re.search(r"[A-Za-z0-9._-]+@[A-Za-z0-9-]+\.(com|br|net|org)", html), "e-mail na página"
-    assert not re.search(r"(?<![\d.])\d{3}\.\d{3}\.\d{3}-\d{2}(?![\d])", html), "CPF formatado na página"
-    assert "BELCAR" not in html.upper(), "nome de outra concessionária na página"
