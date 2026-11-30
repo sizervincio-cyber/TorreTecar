@@ -32,11 +32,9 @@ def test_modulo_abre_a_pagina_na_analise_escolhida():
     assert "this.page==='crm_emplacamentos'?'emplacamentos':'cobertura'" in TORRE
 
 
-def test_versao_publica_mostra_aviso_com_link_da_torre_com_login():
-    # no GitHub Pages (sem servidor) a página com dados do CRM não existe: aviso + link para a Torre com login, nunca 404
+def test_os_tres_modulos_abrem_tambem_no_github_pages():
     assert "const arq=this.page==='crm_cobertura'?'cobertura-territorial.html':'inteligencia-carteira.html#'+qual;" in TORRE
-    assert "if(!window.TORRE_SERVER&&arq.startsWith('cobertura')){const url=TORRE_LOGIN_URL+arq;" in TORRE
-    assert re.search(r"const TORRE_LOGIN_URL='https://[^']+/'", TORRE)
+    assert "TORRE_LOGIN_URL+arq" not in TORRE
     assert 'id="ciAbrir"' in TORRE
 
 

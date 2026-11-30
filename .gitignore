@@ -40,5 +40,3 @@ deploy/ssh/
 # Dados comerciais privados (Preço Fenatran: CSV, manifesto, PDFs e snapshot) - NUNCA versionar
 dados_privados/
 
-# Cobertura territorial: página com clientes por município, gerada fora do repositório e copiada direto para o VPS
-cobertura-territorial.html
