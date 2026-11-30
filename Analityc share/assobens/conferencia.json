@@ -1,62 +1,122 @@
 {
  "periodo": {
-  "inicio": "0000-00-00",
-  "fim": "9999-99-99"
+  "inicio": "2026-01-01",
+  "fim": "2026-11-29"
  },
- "painel_atualizado_em": null,
- "filtros_painel": {},
+ "painel_atualizado_em": "30/11/2026",
+ "filtros_painel": {
+  "Ano Emplac.": "2026 ",
+  "Grupo": "Todos ",
+  "Municipio": "Todos ",
+  "Uf": "Todos ",
+  "Região MB": "Todos ",
+  "Distrito": "Todos ",
+  "Area Operacional": "Todos ",
+  "Combustível": "Todos ",
+  "Ano_Fabricacao_Filtro": "Todos ",
+  "Segmentos": "01-CAMINHAO ",
+  "Subseg.": "Todos ",
+  "Terreno": "Todos ",
+  "Tração": "Todos "
+ },
  "indicadores": [
   {
    "indicador": "Total Mercado",
-   "assobens": null,
-   "torre": 27115,
-   "diferenca": null,
-   "diferenca_pct": null
+   "assobens": 3421,
+   "torre": 3422,
+   "diferenca": 1,
+   "diferenca_pct": 0.03
   },
   {
    "indicador": "Total Mercedes-Benz",
-   "assobens": null,
-   "torre": 4118,
-   "diferenca": null,
-   "diferenca_pct": null
+   "assobens": 563,
+   "torre": 563,
+   "diferenca": 0,
+   "diferenca_pct": 0.0
   },
   {
    "indicador": "Market Share MB (%)",
-   "assobens": null,
-   "torre": 15.19,
-   "diferenca": null,
-   "diferenca_pct": null
+   "assobens": 16.5,
+   "torre": 16.45,
+   "diferenca": -0.05,
+   "diferenca_pct": -0.3
   }
  ],
- "fabricantes": [],
- "por_subsegmento_torre": [
+ "fabricantes": [
   {
-   "chave": "EXTRAPESADOS",
-   "emplacamentos": 12828,
-   "share": 47.31,
-   "mercedes_benz": 1309,
-   "share_mb_na_chave": 10.2
+   "indicador": "Fabricante VOLKSWAGEN",
+   "assobens": 1298,
+   "torre": 1299,
+   "diferenca": 1,
+   "diferenca_pct": 0.08,
+   "share_assobens": 37.94,
+   "share_torre": 37.96
   },
   {
+   "indicador": "Fabricante VOLVO",
+   "assobens": 607,
+   "torre": 607,
+   "diferenca": 0,
+   "diferenca_pct": 0.0,
+   "share_assobens": 17.74,
+   "share_torre": 17.74
+  },
+  {
+   "indicador": "Fabricante IVECO-FIAT",
+   "assobens": 415,
+   "torre": 415,
+   "diferenca": 0,
+   "diferenca_pct": 0.0,
+   "share_assobens": 12.13,
+   "share_torre": 12.13
+  },
+  {
+   "indicador": "Fabricante SCANIA",
+   "assobens": 270,
+   "torre": 270,
+   "diferenca": 0,
+   "diferenca_pct": 0.0,
+   "share_assobens": 7.89,
+   "share_torre": 7.89
+  },
+  {
+   "indicador": "Fabricante OTHERS",
+   "assobens": 268,
+   "torre": null,
+   "diferenca": null,
+   "diferenca_pct": null,
+   "share_assobens": 7.83,
+   "share_torre": null
+  }
+ ],
+ "por_subsegmento_torre": [
+  {
    "chave": "SEMIPESADOS",
-   "emplacamentos": 9102,
-   "share": 33.57,
-   "mercedes_benz": 1418,
-   "share_mb_na_chave": 15.58
+   "emplacamentos": 1500,
+   "share": 43.83,
+   "mercedes_benz": 250,
+   "share_mb_na_chave": 16.67
+  },
+  {
+   "chave": "EXTRAPESADOS",
+   "emplacamentos": 1284,
+   "share": 37.52,
+   "mercedes_benz": 119,
+   "share_mb_na_chave": 9.27
   },
   {
    "chave": "MEDIOS",
-   "emplacamentos": 3147,
-   "share": 11.61,
-   "mercedes_benz": 593,
-   "share_mb_na_chave": 18.84
+   "emplacamentos": 437,
+   "share": 12.77,
+   "mercedes_benz": 111,
+   "share_mb_na_chave": 25.4
   },
   {
    "chave": "LEVES",
-   "emplacamentos": 2038,
-   "share": 7.52,
-   "mercedes_benz": 798,
-   "share_mb_na_chave": 39.16
+   "emplacamentos": 201,
+   "share": 5.87,
+   "mercedes_benz": 83,
+   "share_mb_na_chave": 41.29
   }
  ]
 }
