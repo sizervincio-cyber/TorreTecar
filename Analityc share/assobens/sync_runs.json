@@ -7115,5 +7115,42 @@
    "19:49:21 histórico de preços: 4 linhas novas/alteradas de 60 capturadas"
   ],
   "warnings": []
+ },
+ {
+  "id": "20261201-075133",
+  "started_at": "2026-12-01T07:51:33-03:00",
+  "trigger_type": "scheduler",
+  "executed_by": "sizervincio-cyber",
+  "source": "assobens",
+  "finished_at": "2026-12-01T07:53:07-03:00",
+  "status": "success",
+  "file_name": "0751_emplacamentos.xlsx",
+  "file_hash": "589d245756adbe0927be78ec9557143f66ece6eceab035c4bc1510287ebc6013",
+  "rows_downloaded": 3422,
+  "rows_valid": 3421,
+  "rows_imported": 0,
+  "rows_updated": 0,
+  "rows_rejected": 1,
+  "prices_updated": 4,
+  "rows_enriched": 0,
+  "error_message": null,
+  "duration_seconds": 94.1,
+  "steps": [
+   "07:51:38 tentativa 1/3",
+   "07:51:52 login concluído no portal",
+   "07:51:56 BI autenticado",
+   "07:52:15 download concluído: 0751_emplacamentos.xlsx",
+   "07:52:50 enriquecimento: 56 chassis sem proprietário · janela 2026-01-01 → 2026-12-01",
+   "07:53:05 download de enriquecimento concluído: 0751_enriquecimento.xlsx",
+   "07:53:05 arquivo lido: aba 'Export', 3422 linhas, 17 colunas mapeadas",
+   "07:53:05 normalização: {'validas': 3421, 'rejeitadas': 1, 'motivos': {'data inválida': 1}}",
+   "07:53:05 validação: nível ok, qualidade 75/100",
+   "07:53:05 upsert por CHASSI: 0 inseridos, 0 atualizados, 3421 iguais (matriz 27115)",
+   "07:53:06 enriquecimento: 3366 chassis de caminhões no relatório (0 de outros segmentos ignorados) · 0 inseridos · 0 atualizados/com proprietário · 3366 iguais · 0 ignorados",
+   "07:53:07 KPIs: mercado 27115, MB 4118, share 15.19% (12m: 16.21%); Top 10 em 4 segmentos",
+   "07:53:07 conferência ASSOBENS × Torre: Total Mercado 3421/3422 (Δ1); Total Mercedes-Benz 563/563 (Δ0); Market Share MB (%) 16.5/16.45 (Δ-0.05)",
+   "07:53:07 histórico de preços: 4 linhas novas/alteradas de 60 capturadas"
+  ],
+  "warnings": []
  }
 ]
