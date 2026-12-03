@@ -14,7 +14,7 @@ from fastapi import FastAPI, Form, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse, Response
 from sqlalchemy import select, text
 
-from . import fenatran, oauth, site
+from . import fenatran, oauth, segmentacao_api, site
 from .auth import Limitador, autentica, cria_sessao, encerra_sessao, usuario_da_sessao
 from .config import PERFIL_FRONT, Settings, load_settings
 from .db import make_engine, make_sessionmaker
@@ -159,6 +159,9 @@ def create_app(settings: Settings | None = None, engine=None) -> FastAPI:
 
     # ---------- Preço Fenatran (condições comerciais temporárias; antes da rota genérica de arquivos) ----------
     fenatran.registrar(app, cfg, db, usuario)
+
+    # ---------- Segmentação de Mercado (correções manuais no PostgreSQL; antes da rota genérica de arquivos) ----------
+    segmentacao_api.registrar(app, cfg, db, usuario, host_publico)
 
     # ---------- páginas e dados ----------
     def entrega(path, rel: str, marcador: dict) -> Response:
