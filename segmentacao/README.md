@@ -43,7 +43,7 @@ python -m segmentacao status
 
 ## Correções na tela
 
-- Onde: página **Clientes** (painel "Revisão de segmentos") e **Customer 360** (editor do cliente).
+- Onde: **somente no Customer 360** (editor do cliente). A página **Clientes** só exibe o segmento na carteira (somente leitura) e a subpágina **Segmentação de mercado** lista quem corrigir primeiro, com o botão que abre o Customer 360.
 - Quem edita: `admin` e `gestor`. `vendedor` consulta. `simulacao` não acessa.
 - "Voltar ao automático" remove a correção; o histórico é mantido (append-only).
 - Importar correções já validadas, sem passar pelo GitHub:
@@ -55,7 +55,7 @@ python -m server.app.cli segmentacao-importar --arquivo correcoes.json --login <
 Formato: `{"itens": {"<raiz8>": {"segmento_correto": "Mineração", "observacao": "..."}}}` ou `{"<raiz8>": "Mineração"}`.
 É idempotente. Mantenha o arquivo fora do repositório.
 
-## Tabela "Comportamento por segmento de mercado" (Clientes)
+## Tabela "Comportamento por segmento de mercado" (Clientes › Segmentação de mercado)
 
 Clientes, % clientes, emplacamentos, % do mercado (com e sem intermediários), veículos por cliente, MB e share MB,
 clientes MB, marca líder, subsegmento predominante, % recorrentes, ciclo mediano e evolução anual dos últimos anos
@@ -66,4 +66,4 @@ são marcadas como **intermediários** e ficam fora do "% mercado final".
 
 - Regra: voltar `regras.py` ao commit anterior e rodar `python -m segmentacao classificar`.
 - Migração: `alembic -c server/alembic.ini downgrade 0003` remove só as duas tabelas de segmentação.
-- Tela: reverter as alterações de `Analitycmbb.html` (o antigo Perfil segue disponível como "Porte comercial").
+- Tela: na página Clientes só a coluna Perfil da carteira foi trocada por Segmento de mercado; o restante (filtros, Mekko, quadrantes) segue como antes. Reverter = desfazer as alterações de `Analitycmbb.html`.
