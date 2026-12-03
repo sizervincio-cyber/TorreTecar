@@ -20,6 +20,7 @@ _DADOS = [
     r"Analityc share/consolidado_emplacamentos_2020_2026\.xlsx",
     r"Analityc share/assobens/[\w.-]+\.(json|csv)",
     r"Analityc share/licitacoes/[\w.-]+\.json",
+    r"Analityc share/segmentacao/(segmentos_auto|status)\.json",   # segmento automático (cadastro_cnpj.json fica de fora: só a rotina usa)
     r"inteligencia-carteira\.html",  # página com dados do CRM (atendimento e emplacamentos por região)
     r"cobertura-territorial\.html",  # cobertura territorial MBB por AOP (clientes por município)
 ]

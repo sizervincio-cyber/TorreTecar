@@ -169,3 +169,31 @@ class ComercialEvento(Base):
     usuario: Mapped[str] = mapped_column(String(120))
     detalhe: Mapped[str] = mapped_column(Text, default="")
     em: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=agora, index=True)
+
+
+# ---------- Segmentação de Mercado: correções manuais (só no PostgreSQL, nunca no GitHub) ----------
+# A correção vence o segmento automático e sobrevive a qualquer atualização de emplacamentos: a chave é o CNPJ raiz.
+# O histórico é imutável (só se acrescenta): autor, data, valor anterior e novo. Voltar atrás = nova linha de histórico.
+class SegmentacaoCorrecao(Base):
+    """Estado atual da correção manual de um cliente (um por CNPJ raiz)."""
+    __tablename__ = "segmentacao_correcoes"
+    raiz: Mapped[str] = mapped_column(String(8), primary_key=True)
+    segmento: Mapped[str] = mapped_column(String(40))
+    observacao: Mapped[str] = mapped_column(Text, default="")
+    por: Mapped[str] = mapped_column(String(120))
+    em: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=agora)
+    versao: Mapped[int] = mapped_column(Integer, default=1)
+
+
+class SegmentacaoHistorico(Base):
+    """Trilha de auditoria das correções. `segmento_anterior`/`segmento_novo` nulos = 'segmento automático'."""
+    __tablename__ = "segmentacao_historico"
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    raiz: Mapped[str] = mapped_column(String(8), index=True)
+    acao: Mapped[str] = mapped_column(String(10))                      # definir | alterar | remover
+    segmento_anterior: Mapped[str | None] = mapped_column(String(40), nullable=True)
+    segmento_novo: Mapped[str | None] = mapped_column(String(40), nullable=True)
+    observacao: Mapped[str] = mapped_column(Text, default="")
+    usuario: Mapped[str] = mapped_column(String(120))
+    em: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=agora, index=True)
+    __table_args__ = (CheckConstraint("acao IN ('definir','alterar','remover')", name="ck_segmentacao_historico_acao"),)

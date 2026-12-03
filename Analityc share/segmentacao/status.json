@@ -1,0 +1,138 @@
+{
+ "gerado_em": "2026-12-03T15:43:49+00:00",
+ "versao_regra": "2026.12.03-v1.2",
+ "clientes_pj": 4596,
+ "emplacamentos_pj": 24867,
+ "identificado": {
+  "clientes": 332,
+  "pct_clientes": 7.2,
+  "volume": 7943,
+  "pct_volume": 31.9
+ },
+ "alta": {
+  "clientes": 200,
+  "pct_clientes": 4.4,
+  "volume": 4802,
+  "pct_volume": 19.3
+ },
+ "media": {
+  "clientes": 132,
+  "pct_clientes": 2.9,
+  "volume": 3141,
+  "pct_volume": 12.6
+ },
+ "nao_identificado": {
+  "clientes": 4264,
+  "pct_clientes": 92.8,
+  "volume": 16924,
+  "pct_volume": 68.1
+ },
+ "cadastro_pendente": {
+  "clientes": 3646,
+  "pct_clientes": 79.3,
+  "volume": 5667,
+  "pct_volume": 22.8
+ },
+ "intermediarios": {
+  "clientes": 53,
+  "pct_clientes": 1.2,
+  "volume": 3540,
+  "pct_volume": 14.2
+ },
+ "motivos_ni": {
+  "PRODUTOS_PERIGOSOS_SEM_DETALHE": 29,
+  "TRANSPORTADORA_GENERICA": 323,
+  "EVIDENCIA_INSUFICIENTE": 1220,
+  "CONFLITO_ENTRE_EVIDENCIAS": 30,
+  "INSTITUICAO_FINANCEIRA_PROPRIEDADE_FIDUCIARIA": 11,
+  "SERVICO_NAO_INFORMATIVO": 10,
+  "SEM_EVIDENCIA": 2641
+ },
+ "por_segmento": {
+  "Construção civil": {
+   "clientes": 78,
+   "volume": 1332
+  },
+  "Mineração": {
+   "clientes": 35,
+   "volume": 239
+  },
+  "Canavieiro": {
+   "clientes": 5,
+   "volume": 162
+  },
+  "Órgãos públicos": {
+   "clientes": 29,
+   "volume": 956
+  },
+  "Carga geral": {
+   "clientes": 0,
+   "volume": 0
+  },
+  "Carga frigorificada": {
+   "clientes": 22,
+   "volume": 221
+  },
+  "Combustíveis": {
+   "clientes": 34,
+   "volume": 250
+  },
+  "Locadoras": {
+   "clientes": 26,
+   "volume": 2461
+  },
+  "Implementadoras": {
+   "clientes": 4,
+   "volume": 132
+  },
+  "Revendas de caminhões": {
+   "clientes": 5,
+   "volume": 732
+  },
+  "Concessionárias": {
+   "clientes": 18,
+   "volume": 215
+  },
+  "Grãos e insumos agrícolas": {
+   "clientes": 44,
+   "volume": 670
+  },
+  "Transporte de animais": {
+   "clientes": 0,
+   "volume": 0
+  },
+  "Distribuição urbana": {
+   "clientes": 16,
+   "volume": 354
+  },
+  "Florestal e madeira": {
+   "clientes": 3,
+   "volume": 37
+  },
+  "Cargas especiais e indivisíveis": {
+   "clientes": 0,
+   "volume": 0
+  },
+  "Coleta de resíduos e saneamento": {
+   "clientes": 13,
+   "volume": 182
+  },
+  "Não identificado": {
+   "clientes": 4264,
+   "volume": 16924
+  }
+ },
+ "cadastro": {
+  "cnpjs_total": 4744,
+  "no_cache": 1070,
+  "sem_dados": 0,
+  "consumo_execucao": {
+   "consultas": 0,
+   "erros": 0,
+   "nao_encontrado": 0,
+   "http_429": 0,
+   "bytes": 0,
+   "cache": 0
+  }
+ }
+}
