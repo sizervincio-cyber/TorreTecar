@@ -27,7 +27,7 @@ def classifica(nome, cnae, natureza=2062, n=10, crm=(), dealers=frozenset(), sec
 
 
 def test_catalogo_tem_18_segmentos_e_intermediarios_coerentes():
-    assert len(SEGMENTOS) == 18 and len(set(SEGMENTOS)) == 18 and SEGMENTOS[-1] == NI
+    assert len(SEGMENTOS) == 20 and len(set(SEGMENTOS)) == 20 and {"CEASA", "Líquidos"} <= set(SEGMENTOS) and SEGMENTOS[-1] == NI
     assert set(INTERMEDIARIOS) == {"Concessionárias", "Revendas de caminhões", "Locadoras", "Implementadoras"} and set(INTERMEDIARIOS) <= set(SEGMENTOS)
     assert regras.INTERMEDIARIOS == set(INTERMEDIARIOS)
 

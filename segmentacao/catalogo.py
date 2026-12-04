@@ -6,7 +6,7 @@ SEGMENTOS = (
     "Construção civil", "Mineração", "Canavieiro", "Órgãos públicos", "Carga geral", "Carga frigorificada",
     "Combustíveis", "Locadoras", "Implementadoras", "Revendas de caminhões", "Concessionárias",
     "Grãos e insumos agrícolas", "Transporte de animais", "Distribuição urbana", "Florestal e madeira",
-    "Cargas especiais e indivisíveis", "Coleta de resíduos e saneamento", NAO_IDENTIFICADO,
+    "Cargas especiais e indivisíveis", "Coleta de resíduos e saneamento", "CEASA", "Líquidos", NAO_IDENTIFICADO,
 )
 # Intermediários: não são o operador final do veículo. A tela permite ver o mercado com e sem eles.
 INTERMEDIARIOS = ("Concessionárias", "Revendas de caminhões", "Locadoras", "Implementadoras")

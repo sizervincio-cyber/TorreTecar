@@ -1,6 +1,6 @@
 # Segmentação de Mercado
 
-Troca o antigo "Perfil" visível por **Segmentação de Mercado** (18 categorias, a última é "Não identificado").
+Troca o antigo "Perfil" visível por **Segmentação de Mercado** (20 categorias, a última é "Não identificado"; CEASA e Líquidos entraram em 04/12/2026).
 Porte comercial (Varejo/Regional/Frotista), score, quadrantes e Classe MBB continuam calculados como antes.
 
 ## Como o segmento de um cliente é definido

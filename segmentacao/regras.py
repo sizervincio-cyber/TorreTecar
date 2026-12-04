@@ -130,7 +130,7 @@ CRM_V1 = {
     "MADEIRA": ("Florestal e madeira", 2), "FLORESTAL": ("Florestal e madeira", 2), "ADMINISTRAÇÃO PÚBLICA": ("Órgãos públicos", 2),
     "ÁGUA, ESGOTO E ATIVIDADES DE GESTÃO DE RESIDUOS": ("Coleta de resíduos e saneamento", 2), "RECICLAGEM": ("Coleta de resíduos e saneamento", 2),
     "FRIGORÍFICO": ("Carga frigorificada", 1), "ALUGUEL DE MÁQUINAS E EQUIPAMENTOS": ("Locadoras", 1),
-    "BEBIDAS": ("Distribuição urbana", 1), "SUPERMECADO": ("Distribuição urbana", 1), "CEASA": ("Distribuição urbana", 1), "HORTIGRANJEIRO": ("Distribuição urbana", 1),
+    "BEBIDAS": ("Distribuição urbana", 1), "SUPERMECADO": ("Distribuição urbana", 1), "CEASA": ("CEASA", 1), "HORTIGRANJEIRO": ("CEASA", 1),
 }   # varejo/atacado, transporte de carga, indústria, serviços etc. NÃO viram evidência (rótulo de setor, não de operação)
 
 

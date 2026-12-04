@@ -45,7 +45,7 @@ def test_exige_login_e_perfil(amb):
     assert logado(amb, "sim").get("/api/segmentacao/correcoes").status_code == 403      # simulação não vê dados
     v = logado(amb, "vend")
     r = v.get("/api/segmentacao/correcoes")
-    assert r.status_code == 200 and r.json()["pode_editar"] is False and len(r.json()["segmentos"]) == 18
+    assert r.status_code == 200 and r.json()["pode_editar"] is False and len(r.json()["segmentos"]) == 20
     assert v.put(f"/api/segmentacao/correcoes/{RAIZ}", json={"segmento": "Mineração"}, headers=ACAO).status_code == 403
     assert logado(amb, "gestor").get("/api/segmentacao/correcoes").json()["pode_editar"] is True
 
