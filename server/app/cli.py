@@ -8,6 +8,8 @@
   python -m server.app.cli oauth-revogar --login giselle   (derruba o acesso do ChatGPT desse usuário)
   python -m server.app.cli oauth-revogar --todos           (derruba o acesso OAuth de todo mundo)
   python -m server.app.cli segmentacao-importar --arquivo correcoes.json --login matheus [--simular]
+  python -m server.app.cli segmentacao-exportar --arquivo correcoes_publicadas.json
+        (gera a cópia pública das correções para o GitHub Pages: só CNPJ raiz → segmento, sem autor nem observação)
         (grava correções de Segmentação de Mercado já validadas; o arquivo fica fora do git. Aceita
          {"itens": {"<raiz8>": {"segmento_correto": "...", "observacao": "..."}}} ou {"<raiz8>": "Segmento"})
 
@@ -77,6 +79,21 @@ def _segmentacao_importar(db, a, u) -> int:
     return 0
 
 
+def _segmentacao_exportar(db, a) -> int:
+    """Cópia pública e estática das correções vigentes (GitHub Pages não acessa o banco). Sem autor, e-mail ou observação."""
+    import json
+    from datetime import date
+    from pathlib import Path
+
+    rows = db.scalars(select(SegmentacaoCorrecao).order_by(SegmentacaoCorrecao.raiz)).all()
+    corpo = {"gerado_em": date.today().isoformat(), "total": len(rows),
+             "fonte": "correções manuais da Torre (servidor), publicadas para a versão estática",
+             "correcoes": {r.raiz: {"s": r.segmento} for r in rows}}
+    Path(a.arquivo).write_text(json.dumps(corpo, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"{len(rows)} correções exportadas para {a.arquivo}")
+    return 0
+
+
 def main(argv=None, engine=None) -> int:
     p = argparse.ArgumentParser(prog="torre-usuarios")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -99,6 +116,8 @@ def main(argv=None, engine=None) -> int:
     si.add_argument("--arquivo", required=True)
     si.add_argument("--login", required=True)
     si.add_argument("--simular", action="store_true")
+    se = sub.add_parser("segmentacao-exportar")
+    se.add_argument("--arquivo", required=True)
     rv = sub.add_parser("oauth-revogar")
     g = rv.add_mutually_exclusive_group(required=True)
     g.add_argument("--login")
@@ -115,6 +134,8 @@ def main(argv=None, engine=None) -> int:
             return 0
         if a.cmd == "segmentacao-importar":
             return _segmentacao_importar(db, a, u)
+        if a.cmd == "segmentacao-exportar":
+            return _segmentacao_exportar(db, a)
         if a.cmd == "oauth-clientes":
             from sqlalchemy import func
             for x in db.scalars(select(OAuthCliente).order_by(OAuthCliente.criado_em)):

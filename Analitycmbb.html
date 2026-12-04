@@ -1657,6 +1657,10 @@ async function segCarrega(){
  try{const r=await fetch('Analityc share/segmentacao/segmentos_auto.json',{cache:'no-store'});
   if(r.ok){const j=await r.json();SEG.auto=j.por_raiz||{};SEG.segmentos=j.segmentos||[];SEG.interm=j.intermediarios||[];SEG.versao=j.versao_regra||'';SEG.gerado=j.gerado_em||''}
   else SEG.erro='Segmentação automática indisponível (segmentos_auto.json).'}catch(e){SEG.erro='Segmentação automática indisponível neste modo de abertura.'}
+ if(!window.TORRE_SERVER){
+  /* versão estática (GitHub Pages): cópia pública das correções, só leitura; a edição é na Torre com login */
+  try{const r=await fetch('Analityc share/segmentacao/correcoes_publicadas.json',{cache:'no-store'});if(r.ok){const j=await r.json();SEG.over=j.correcoes||{};SEG.overGerado=j.gerado_em||''}}catch(e){}
+ }
  if(window.TORRE_SERVER){
   try{const r=await fetch('/api/segmentacao/correcoes',{credentials:'same-origin',cache:'no-store'});
    if(r.ok){const j=await r.json();SEG.over=j.correcoes||{};SEG.podeEditar=!!j.pode_editar;if(j.segmentos&&j.segmentos.length)SEG.segmentos=j.segmentos}

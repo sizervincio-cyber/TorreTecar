@@ -176,3 +176,26 @@ def test_cli_importa_correcoes_validadas_e_e_idempotente(amb, tmp_path):
     arq.write_text(json.dumps({RAIZ: "Segmento inexistente"}), encoding="utf-8")
     with pytest.raises(SystemExit):
         cli.main(["segmentacao-importar", "--arquivo", str(arq), "--login", "admin"], engine=engine)
+
+
+def test_cli_exporta_copia_publica_sem_autor_nem_observacao(amb, tmp_path):
+    import json
+
+    from server.app import cli
+
+    _, engine, S = amb
+    arq = tmp_path / "corr.json"
+    arq.write_text(json.dumps({"itens": {RAIZ: {"segmento_correto": "CEASA", "observacao": "fonte interna"}}}), encoding="utf-8")
+    assert cli.main(["segmentacao-importar", "--arquivo", str(arq), "--login", "admin"], engine=engine) == 0
+    pub = tmp_path / "pub.json"
+    assert cli.main(["segmentacao-exportar", "--arquivo", str(pub)], engine=engine) == 0
+    j = json.loads(pub.read_text(encoding="utf-8"))
+    assert j["total"] == 1 and j["correcoes"] == {RAIZ: {"s": "CEASA"}}
+    texto = pub.read_text(encoding="utf-8")
+    assert "admin" not in texto and "fonte interna" not in texto
+
+
+def test_versao_estatica_le_copia_publica_das_correcoes():
+    from pathlib import Path
+    torre = (Path(__file__).resolve().parents[1] / "Analitycmbb.html").read_text(encoding="utf-8")
+    assert "fetch('Analityc share/segmentacao/correcoes_publicadas.json'" in torre
