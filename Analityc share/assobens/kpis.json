@@ -1,12 +1,11 @@
 {
- "gerado_em": "2026-12-02",
- "data_maxima": "2026-11-30",
- "total_mercado": 27131,
- "total_mercedes_benz": 4119,
- "market_share_mb": 15.18,
+ "gerado_em": "2026-12-04",
+ "data_maxima": "2026-12-02",
+ "total_mercado": 27160,
+ "total_mercedes_benz": 4120,
+ "market_share_mb": 15.17,
  "ultimos_12_meses": {
   "meses": [
-   "2025-12",
    "2026-01",
    "2026-02",
    "2026-03",
@@ -17,72 +16,73 @@
    "2026-08",
    "2026-09",
    "2026-10",
-   "2026-11"
+   "2026-11",
+   "2026-12"
   ],
-  "total_mercado": 3735,
-  "total_mercedes_benz": 604,
-  "market_share_mb": 16.17,
+  "total_mercado": 3467,
+  "total_mercedes_benz": 565,
+  "market_share_mb": 16.3,
   "por_marca": [
    {
     "chave": "VW",
-    "emplacamentos": 1376,
-    "share": 36.84,
+    "emplacamentos": 1329,
+    "share": 38.33,
     "mercedes_benz": 0,
     "share_mb_na_chave": 0.0
    },
    {
     "chave": "VOLVO",
-    "emplacamentos": 690,
-    "share": 18.47,
+    "emplacamentos": 614,
+    "share": 17.71,
     "mercedes_benz": 0,
     "share_mb_na_chave": 0.0
    },
    {
     "chave": "M.BENZ",
-    "emplacamentos": 604,
-    "share": 16.17,
-    "mercedes_benz": 604,
+    "emplacamentos": 565,
+    "share": 16.3,
+    "mercedes_benz": 565,
     "share_mb_na_chave": 100.0
    },
    {
     "chave": "IVECO",
-    "emplacamentos": 476,
-    "share": 12.74,
+    "emplacamentos": 419,
+    "share": 12.09,
     "mercedes_benz": 0,
     "share_mb_na_chave": 0.0
    },
    {
     "chave": "SCANIA",
-    "emplacamentos": 296,
-    "share": 7.93,
+    "emplacamentos": 271,
+    "share": 7.82,
     "mercedes_benz": 0,
     "share_mb_na_chave": 0.0
    },
    {
     "chave": "FOTON",
-    "emplacamentos": 151,
-    "share": 4.04,
+    "emplacamentos": 142,
+    "share": 4.1,
     "mercedes_benz": 0,
     "share_mb_na_chave": 0.0
    },
    {
     "chave": "DAF",
-    "emplacamentos": 126,
-    "share": 3.37,
+    "emplacamentos": 111,
+    "share": 3.2,
     "mercedes_benz": 0,
     "share_mb_na_chave": 0.0
    },
    {
     "chave": "AGRAL",
     "emplacamentos": 13,
-    "share": 0.35,
+    "share": 0.37,
     "mercedes_benz": 0,
     "share_mb_na_chave": 0.0
    },
    {
     "chave": "HYUNDA",
     "emplacamentos": 2,
-    "share": 0.05,
+    "share": 0.06,
     "mercedes_benz": 0,
     "share_mb_na_chave": 0.0
    },
@@ -97,31 +97,31 @@
   "por_subsegmento": [
    {
     "chave": "SEMIPESADOS",
-    "emplacamentos": 1591,
-    "share": 42.6,
-    "mercedes_benz": 262,
-    "share_mb_na_chave": 16.47
+    "emplacamentos": 1515,
+    "share": 43.7,
+    "mercedes_benz": 250,
+    "share_mb_na_chave": 16.5
    },
    {
     "chave": "EXTRAPESADOS",
-    "emplacamentos": 1445,
-    "share": 38.69,
-    "mercedes_benz": 129,
-    "share_mb_na_chave": 8.93
+    "emplacamentos": 1304,
+    "share": 37.61,
+    "mercedes_benz": 120,
+    "share_mb_na_chave": 9.2
    },
    {
     "chave": "MEDIOS",
-    "emplacamentos": 478,
-    "share": 12.8,
-    "mercedes_benz": 117,
-    "share_mb_na_chave": 24.48
+    "emplacamentos": 444,
+    "share": 12.81,
+    "mercedes_benz": 111,
+    "share_mb_na_chave": 25.0
    },
    {
     "chave": "LEVES",
-    "emplacamentos": 221,
-    "share": 5.92,
-    "mercedes_benz": 96,
-    "share_mb_na_chave": 43.44
+    "emplacamentos": 204,
+    "share": 5.88,
+    "mercedes_benz": 84,
+    "share_mb_na_chave": 41.18
    }
   ]
  },
@@ -164,9 +164,9 @@
   },
   {
    "periodo": "2026",
-   "total_mercado": 3438,
-   "mercedes_benz": 564,
-   "market_share_mb": 16.4
+   "total_mercado": 3467,
+   "mercedes_benz": 565,
+   "market_share_mb": 16.3
   }
  ],
  "por_mes": [
@@ -667,48 +667,54 @@
    "total_mercado": 328,
    "mercedes_benz": 44,
    "market_share_mb": 13.41
+  },
+  {
+   "periodo": "2026-12",
+   "total_mercado": 29,
+   "mercedes_benz": 1,
+   "market_share_mb": 3.45
   }
  ],
  "por_marca": [
   {
    "chave": "VW",
-   "emplacamentos": 9738,
-   "share": 35.89,
+   "emplacamentos": 9758,
+   "share": 35.93,
    "mercedes_benz": 0,
    "share_mb_na_chave": 0.0
   },
   {
    "chave": "VOLVO",
-   "emplacamentos": 5516,
+   "emplacamentos": 5521,
    "share": 20.33,
    "mercedes_benz": 0,
    "share_mb_na_chave": 0.0
   },
   {
    "chave": "M.BENZ",
-   "emplacamentos": 4119,
-   "share": 15.18,
-   "mercedes_benz": 4119,
+   "emplacamentos": 4120,
+   "share": 15.17,
+   "mercedes_benz": 4120,
    "share_mb_na_chave": 100.0
   },
   {
    "chave": "IVECO",
-   "emplacamentos": 2852,
+   "emplacamentos": 2854,
    "share": 10.51,
    "mercedes_benz": 0,
    "share_mb_na_chave": 0.0
   },
   {
    "chave": "SCANIA",
-   "emplacamentos": 2762,
-   "share": 10.18,
+   "emplacamentos": 2763,
+   "share": 10.17,
    "mercedes_benz": 0,
    "share_mb_na_chave": 0.0
   },
   {
    "chave": "DAF",
    "emplacamentos": 1614,
-   "share": 5.95,
+   "share": 5.94,
    "mercedes_benz": 0,
    "share_mb_na_chave": 0.0
   },
@@ -758,61 +764,61 @@
  "por_subsegmento": [
   {
    "chave": "EXTRAPESADOS",
-   "emplacamentos": 12832,
+   "emplacamentos": 12848,
    "share": 47.3,
-   "mercedes_benz": 1309,
+   "mercedes_benz": 1310,
    "share_mb_na_chave": 10.2
   },
   {
    "chave": "SEMIPESADOS",
-   "emplacamentos": 9111,
-   "share": 33.58,
+   "emplacamentos": 9117,
+   "share": 33.57,
    "mercedes_benz": 1418,
-   "share_mb_na_chave": 15.56
+   "share_mb_na_chave": 15.55
   },
   {
    "chave": "MEDIOS",
-   "emplacamentos": 3149,
+   "emplacamentos": 3154,
    "share": 11.61,
    "mercedes_benz": 593,
-   "share_mb_na_chave": 18.83
+   "share_mb_na_chave": 18.8
   },
   {
    "chave": "LEVES",
-   "emplacamentos": 2039,
-   "share": 7.52,
+   "emplacamentos": 2041,
+   "share": 7.51,
    "mercedes_benz": 799,
-   "share_mb_na_chave": 39.19
+   "share_mb_na_chave": 39.15
   }
  ],
  "por_tracao": [
   {
    "chave": "6X4",
-   "emplacamentos": 9566,
-   "share": 35.26,
-   "mercedes_benz": 982,
+   "emplacamentos": 9574,
+   "share": 35.25,
+   "mercedes_benz": 983,
    "share_mb_na_chave": 10.27
   },
   {
    "chave": "4X2",
-   "emplacamentos": 9164,
+   "emplacamentos": 9174,
    "share": 33.78,
    "mercedes_benz": 1739,
-   "share_mb_na_chave": 18.98
+   "share_mb_na_chave": 18.96
   },
   {
    "chave": "6X2",
-   "emplacamentos": 6808,
+   "emplacamentos": 6815,
    "share": 25.09,
    "mercedes_benz": 1142,
-   "share_mb_na_chave": 16.77
+   "share_mb_na_chave": 16.76
   },
   {
    "chave": "8X2",
-   "emplacamentos": 1394,
-   "share": 5.14,
+   "emplacamentos": 1398,
+   "share": 5.15,
    "mercedes_benz": 239,
-   "share_mb_na_chave": 17.14
+   "share_mb_na_chave": 17.1
   },
   {
    "chave": "8X4",
@@ -839,31 +845,31 @@
  "por_area_operacional": [
   {
    "chave": "GOIANIA",
-   "emplacamentos": 14368,
-   "share": 52.96,
+   "emplacamentos": 14388,
+   "share": 52.97,
    "mercedes_benz": 2211,
-   "share_mb_na_chave": 15.39
+   "share_mb_na_chave": 15.37
   },
   {
    "chave": "PALMAS",
-   "emplacamentos": 5684,
-   "share": 20.95,
-   "mercedes_benz": 679,
+   "emplacamentos": 5688,
+   "share": 20.94,
+   "mercedes_benz": 680,
    "share_mb_na_chave": 11.95
   },
   {
    "chave": "ANAPOLIS",
-   "emplacamentos": 4676,
+   "emplacamentos": 4680,
    "share": 17.23,
    "mercedes_benz": 872,
-   "share_mb_na_chave": 18.65
+   "share_mb_na_chave": 18.63
   },
   {
    "chave": "PRIMAVERA DO LESTE",
-   "emplacamentos": 2385,
-   "share": 8.79,
+   "emplacamentos": 2386,
+   "share": 8.78,
    "mercedes_benz": 353,
-   "share_mb_na_chave": 14.8
+   "share_mb_na_chave": 14.79
   },
   {
    "chave": "CACHOEIRO DE ITAPEMIRIM",
@@ -876,91 +882,91 @@
  "por_uf": [
   {
    "chave": "GO",
-   "emplacamentos": 19046,
-   "share": 70.2,
+   "emplacamentos": 19070,
+   "share": 70.21,
    "mercedes_benz": 3084,
-   "share_mb_na_chave": 16.19
+   "share_mb_na_chave": 16.17
   },
   {
    "chave": "TO",
-   "emplacamentos": 5700,
-   "share": 21.01,
-   "mercedes_benz": 682,
-   "share_mb_na_chave": 11.96
+   "emplacamentos": 5704,
+   "share": 21.0,
+   "mercedes_benz": 683,
+   "share_mb_na_chave": 11.97
   },
   {
    "chave": "MT",
-   "emplacamentos": 2385,
-   "share": 8.79,
+   "emplacamentos": 2386,
+   "share": 8.78,
    "mercedes_benz": 353,
-   "share_mb_na_chave": 14.8
+   "share_mb_na_chave": 14.79
   }
  ],
  "por_terreno": [
   {
    "chave": "ON ROAD",
-   "emplacamentos": 25067,
-   "share": 92.39,
-   "mercedes_benz": 3524,
-   "share_mb_na_chave": 14.06
+   "emplacamentos": 25086,
+   "share": 92.36,
+   "mercedes_benz": 3525,
+   "share_mb_na_chave": 14.05
   },
   {
    "chave": "OFF ROAD",
-   "emplacamentos": 1448,
+   "emplacamentos": 1451,
    "share": 5.34,
    "mercedes_benz": 464,
-   "share_mb_na_chave": 32.04
+   "share_mb_na_chave": 31.98
   },
   {
    "chave": "(vazio)",
-   "emplacamentos": 616,
-   "share": 2.27,
+   "emplacamentos": 623,
+   "share": 2.29,
    "mercedes_benz": 131,
-   "share_mb_na_chave": 21.27
+   "share_mb_na_chave": 21.03
   }
  ],
  "top_municipios": [
   {
    "chave": "GOIANIA|GO",
-   "emplacamentos": 6402,
+   "emplacamentos": 6410,
    "share": 23.6,
    "mercedes_benz": 1119,
-   "share_mb_na_chave": 17.48
+   "share_mb_na_chave": 17.46
   },
   {
    "chave": "APARECIDA DE GOIANIA|GO",
-   "emplacamentos": 2988,
-   "share": 11.01,
+   "emplacamentos": 2997,
+   "share": 11.03,
    "mercedes_benz": 354,
-   "share_mb_na_chave": 11.85
+   "share_mb_na_chave": 11.81
   },
   {
    "chave": "ANAPOLIS|GO",
-   "emplacamentos": 2420,
+   "emplacamentos": 2422,
    "share": 8.92,
    "mercedes_benz": 334,
-   "share_mb_na_chave": 13.8
+   "share_mb_na_chave": 13.79
   },
   {
    "chave": "PALMAS|TO",
-   "emplacamentos": 2188,
+   "emplacamentos": 2189,
    "share": 8.06,
-   "mercedes_benz": 393,
-   "share_mb_na_chave": 17.96
+   "mercedes_benz": 394,
+   "share_mb_na_chave": 18.0
   },
   {
    "chave": "HIDROLANDIA|GO",
    "emplacamentos": 1736,
-   "share": 6.4,
+   "share": 6.39,
    "mercedes_benz": 38,
    "share_mb_na_chave": 2.19
   },
   {
    "chave": "GURUPI|TO",
-   "emplacamentos": 717,
+   "emplacamentos": 718,
    "share": 2.64,
    "mercedes_benz": 49,
-   "share_mb_na_chave": 6.83
+   "share_mb_na_chave": 6.82
   },
   {
    "chave": "PORTO NACIONAL|TO",
@@ -992,10 +998,10 @@
   },
   {
    "chave": "SENADOR CANEDO|GO",
-   "emplacamentos": 482,
+   "emplacamentos": 483,
    "share": 1.78,
    "mercedes_benz": 152,
-   "share_mb_na_chave": 31.54
+   "share_mb_na_chave": 31.47
   },
   {
    "chave": "FATIMA|TO",
@@ -1007,7 +1013,7 @@
   {
    "chave": "URUACU|GO",
    "emplacamentos": 327,
-   "share": 1.21,
+   "share": 1.2,
    "mercedes_benz": 24,
    "share_mb_na_chave": 7.34
   },
@@ -1035,7 +1041,7 @@
   {
    "chave": "ITABERAI|GO",
    "emplacamentos": 243,
-   "share": 0.9,
+   "share": 0.89,
    "mercedes_benz": 49,
    "share_mb_na_chave": 20.16
   },
@@ -1048,10 +1054,10 @@
   },
   {
    "chave": "CANARANA|MT",
-   "emplacamentos": 223,
+   "emplacamentos": 224,
    "share": 0.82,
    "mercedes_benz": 60,
-   "share_mb_na_chave": 26.91
+   "share_mb_na_chave": 26.79
   },
   {
    "chave": "QUERENCIA|MT",
@@ -1062,526 +1068,422 @@
   }
  ],
  "ranking_modelos_12m": {
-  "EXTRAPESADOS": [
+  "SEMIPESADOS": [
    {
     "posicao": 1,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/FH 540 6X4T",
-    "emplacamentos": 294,
-    "market_share": 20.35,
-    "total_segmento": 1445
+    "fabricante": "VW",
+    "modelo": "VW/26.260 CRM 6X2",
+    "emplacamentos": 244,
+    "market_share": 16.11,
+    "total_segmento": 1515
    },
    {
     "posicao": 2,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/S-WAY 480-6X2",
-    "emplacamentos": 71,
-    "market_share": 4.91,
-    "total_segmento": 1445
+    "fabricante": "VW",
+    "modelo": "VW/17.210 CRM 4X2",
+    "emplacamentos": 161,
+    "market_share": 10.63,
+    "total_segmento": 1515
    },
    {
     "posicao": 3,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/FH 460 6X2T",
-    "emplacamentos": 69,
-    "market_share": 4.78,
-    "total_segmento": 1445
+    "fabricante": "VW",
+    "modelo": "VW/18.260 CRM 4X2 4P",
+    "emplacamentos": 118,
+    "market_share": 7.79,
+    "total_segmento": 1515
    },
    {
     "posicao": 4,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/R560 A6X4",
-    "emplacamentos": 61,
-    "market_share": 4.22,
-    "total_segmento": 1445
+    "fabricante": "VW",
+    "modelo": "VW/30.320 CRM 8X2",
+    "emplacamentos": 98,
+    "market_share": 6.47,
+    "total_segmento": 1515
    },
    {
     "posicao": 5,
-    "fabricante": "DAF",
-    "modelo": "DAF/XF FTT 530",
-    "emplacamentos": 61,
-    "market_share": 4.22,
-    "total_segmento": 1445
+    "fabricante": "IVECO",
+    "modelo": "IVECO/TECTOR 24-280",
+    "emplacamentos": 85,
+    "market_share": 5.61,
+    "total_segmento": 1515
    },
    {
     "posicao": 6,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 27-320",
-    "emplacamentos": 60,
-    "market_share": 4.15,
-    "total_segmento": 1445
+    "fabricante": "VW",
+    "modelo": "VW/26.320 CRM 6X2",
+    "emplacamentos": 77,
+    "market_share": 5.08,
+    "total_segmento": 1515
    },
    {
     "posicao": 7,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/S-WAY 540-6X4",
-    "emplacamentos": 57,
-    "market_share": 3.94,
-    "total_segmento": 1445
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/VM 290 6X2 R",
+    "emplacamentos": 70,
+    "market_share": 4.62,
+    "total_segmento": 1515
    },
    {
     "posicao": 8,
-    "fabricante": "VW",
-    "modelo": "VW/29.530 MTM 6X4",
-    "emplacamentos": 55,
-    "market_share": 3.81,
-    "total_segmento": 1445
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 2429",
+    "emplacamentos": 68,
+    "market_share": 4.49,
+    "total_segmento": 1515
    },
    {
     "posicao": 9,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/VM 360 8X2 R",
-    "emplacamentos": 53,
-    "market_share": 3.67,
-    "total_segmento": 1445
+    "fabricante": "IVECO",
+    "modelo": "IVECO/TECTOR 15-210",
+    "emplacamentos": 64,
+    "market_share": 4.22,
+    "total_segmento": 1515
    },
    {
     "posicao": 10,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/R460 A6X2",
-    "emplacamentos": 50,
-    "market_share": 3.46,
-    "total_segmento": 1445
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 2429CL",
+    "emplacamentos": 63,
+    "market_share": 4.16,
+    "total_segmento": 1515
    },
    {
     "posicao": 11,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/R500 A6X4",
-    "emplacamentos": 46,
-    "market_share": 3.18,
-    "total_segmento": 1445
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/VM 290 6X4 R",
+    "emplacamentos": 56,
+    "market_share": 3.7,
+    "total_segmento": 1515
    },
    {
     "posicao": 12,
     "fabricante": "VW",
-    "modelo": "VW/28.480 MTM 6X2 HD",
-    "emplacamentos": 41,
-    "market_share": 2.84,
-    "total_segmento": 1445
+    "modelo": "VW/DELIVERY 14.180",
+    "emplacamentos": 51,
+    "market_share": 3.37,
+    "total_segmento": 1515
    },
    {
     "posicao": 13,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/G460 A6X2L",
-    "emplacamentos": 40,
-    "market_share": 2.77,
-    "total_segmento": 1445
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 1719 CL",
+    "emplacamentos": 47,
+    "market_share": 3.1,
+    "total_segmento": 1515
    },
    {
     "posicao": 14,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ACTROS 2653S",
-    "emplacamentos": 34,
-    "market_share": 2.35,
-    "total_segmento": 1445
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/VM 290 4X2 R",
+    "emplacamentos": 40,
+    "market_share": 2.64,
+    "total_segmento": 1515
    },
    {
     "posicao": 15,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/P320 B8X2",
-    "emplacamentos": 33,
-    "market_share": 2.28,
-    "total_segmento": 1445
+    "fabricante": "FOTON",
+    "modelo": "FOTON/AUMAN D 1722B",
+    "emplacamentos": 38,
+    "market_share": 2.51,
+    "total_segmento": 1515
    },
    {
     "posicao": 16,
-    "fabricante": "VW",
-    "modelo": "VW/31.320 CRM 6X4",
-    "emplacamentos": 28,
-    "market_share": 1.94,
-    "total_segmento": 1445
+    "fabricante": "IVECO",
+    "modelo": "IVECO/TECTOR 17-210",
+    "emplacamentos": 22,
+    "market_share": 1.45,
+    "total_segmento": 1515
    },
    {
     "posicao": 17,
-    "fabricante": "VW",
-    "modelo": "VW/27.320 CRM 6X4",
-    "emplacamentos": 27,
-    "market_share": 1.87,
-    "total_segmento": 1445
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 3033CE",
+    "emplacamentos": 22,
+    "market_share": 1.45,
+    "total_segmento": 1515
    },
    {
     "posicao": 18,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/R420 A6X2",
-    "emplacamentos": 27,
-    "market_share": 1.87,
-    "total_segmento": 1445
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 2429CE",
+    "emplacamentos": 22,
+    "market_share": 1.45,
+    "total_segmento": 1515
    },
    {
     "posicao": 19,
-    "fabricante": "VW",
-    "modelo": "VW/20.480 CTM 4X2",
-    "emplacamentos": 24,
-    "market_share": 1.66,
-    "total_segmento": 1445
+    "fabricante": "FOTON",
+    "modelo": "I/FOTON AUMAN D 1722B",
+    "emplacamentos": 22,
+    "market_share": 1.45,
+    "total_segmento": 1515
    },
    {
     "posicao": 20,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/VM 360 6X4 R",
-    "emplacamentos": 23,
-    "market_share": 1.59,
-    "total_segmento": 1445
+    "fabricante": "IVECO",
+    "modelo": "IVECO/TECTOR 24-320-CL",
+    "emplacamentos": 15,
+    "market_share": 0.99,
+    "total_segmento": 1515
    },
    {
     "posicao": 21,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/FH 500 6X2T",
-    "emplacamentos": 23,
-    "market_share": 1.59,
-    "total_segmento": 1445
+    "fabricante": "VW",
+    "modelo": "VW/18.210 CRM 4X2",
+    "emplacamentos": 14,
+    "market_share": 0.92,
+    "total_segmento": 1515
    },
    {
     "posicao": 22,
     "fabricante": "VW",
-    "modelo": "VW/25.480 CTM 6X2 HD",
-    "emplacamentos": 22,
-    "market_share": 1.52,
-    "total_segmento": 1445
+    "modelo": "VW/18.260 CRM 4X2",
+    "emplacamentos": 14,
+    "market_share": 0.92,
+    "total_segmento": 1515
    },
    {
     "posicao": 23,
     "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ACTROS 2548S",
-    "emplacamentos": 22,
-    "market_share": 1.52,
-    "total_segmento": 1445
+    "modelo": "M.BENZ/ATEGO 1733TRIEL B",
+    "emplacamentos": 11,
+    "market_share": 0.73,
+    "total_segmento": 1515
    },
    {
     "posicao": 24,
-    "fabricante": "DAF",
-    "modelo": "DAF/XF FTS 480",
-    "emplacamentos": 20,
-    "market_share": 1.38,
-    "total_segmento": 1445
+    "fabricante": "AGRAL",
+    "modelo": "AGRALE/A15000 P8",
+    "emplacamentos": 10,
+    "market_share": 0.66,
+    "total_segmento": 1515
    },
    {
     "posicao": 25,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 2730",
-    "emplacamentos": 18,
-    "market_share": 1.25,
-    "total_segmento": 1445
+    "fabricante": "VW",
+    "modelo": "VW/18.320 CRM 4X2",
+    "emplacamentos": 9,
+    "market_share": 0.59,
+    "total_segmento": 1515
    },
    {
     "posicao": 26,
     "fabricante": "DAF",
-    "modelo": "DAF/XF FTT 530 SSC",
-    "emplacamentos": 17,
-    "market_share": 1.18,
-    "total_segmento": 1445
+    "modelo": "DAF/CF FAC 310",
+    "emplacamentos": 9,
+    "market_share": 0.59,
+    "total_segmento": 1515
    },
    {
     "posicao": 27,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 3133CE",
-    "emplacamentos": 14,
-    "market_share": 0.97,
-    "total_segmento": 1445
+    "fabricante": "IVECO",
+    "modelo": "IVECO/TECTOR 17-280",
+    "emplacamentos": 8,
+    "market_share": 0.53,
+    "total_segmento": 1515
    },
    {
     "posicao": 28,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/FH 540 6X4T SUSP",
-    "emplacamentos": 14,
-    "market_share": 0.97,
-    "total_segmento": 1445
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 1726 CL",
+    "emplacamentos": 8,
+    "market_share": 0.53,
+    "total_segmento": 1515
    },
    {
     "posicao": 29,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/AXOR 2545S",
-    "emplacamentos": 13,
-    "market_share": 0.9,
-    "total_segmento": 1445
+    "fabricante": "VW",
+    "modelo": "VW/26.260 CRM 6X2 4P",
+    "emplacamentos": 7,
+    "market_share": 0.46,
+    "total_segmento": 1515
    },
    {
     "posicao": 30,
-    "fabricante": "VW",
-    "modelo": "VW/27.260 CRM 6X4",
-    "emplacamentos": 12,
-    "market_share": 0.83,
-    "total_segmento": 1445
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/P280 B6X2",
+    "emplacamentos": 5,
+    "market_share": 0.33,
+    "total_segmento": 1515
    },
    {
     "posicao": 31,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/R540 A6X4",
-    "emplacamentos": 12,
-    "market_share": 0.83,
-    "total_segmento": 1445
+    "fabricante": "IVECO",
+    "modelo": "IVECO/TECTOR 31-320-CL",
+    "emplacamentos": 4,
+    "market_share": 0.26,
+    "total_segmento": 1515
    },
    {
     "posicao": 32,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/VM 360 6X2 R",
-    "emplacamentos": 11,
-    "market_share": 0.76,
-    "total_segmento": 1445
+    "fabricante": "IVECO",
+    "modelo": "IVECO/TECTOR 17-320C",
+    "emplacamentos": 4,
+    "market_share": 0.26,
+    "total_segmento": 1515
    },
    {
     "posicao": 33,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/VM 360 4X2 T",
-    "emplacamentos": 10,
-    "market_share": 0.69,
-    "total_segmento": 1445
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 2433CE",
+    "emplacamentos": 3,
+    "market_share": 0.2,
+    "total_segmento": 1515
    },
    {
     "posicao": 34,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 2730CE",
-    "emplacamentos": 8,
-    "market_share": 0.55,
-    "total_segmento": 1445
+    "fabricante": "DAF",
+    "modelo": "DAF/CF FAS 310",
+    "emplacamentos": 3,
+    "market_share": 0.2,
+    "total_segmento": 1515
    },
    {
     "posicao": 35,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/R450 A6X2",
-    "emplacamentos": 6,
-    "market_share": 0.42,
-    "total_segmento": 1445
+    "fabricante": "FOTON",
+    "modelo": "FOTON/AUMAN D 1722A",
+    "emplacamentos": 3,
+    "market_share": 0.2,
+    "total_segmento": 1515
    },
    {
     "posicao": 36,
-    "fabricante": "DAF",
-    "modelo": "DAF/XF FTS 480 SSC",
-    "emplacamentos": 6,
-    "market_share": 0.42,
-    "total_segmento": 1445
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 1726 CE",
+    "emplacamentos": 2,
+    "market_share": 0.13,
+    "total_segmento": 1515
    },
    {
     "posicao": 37,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ACTROS 2651S",
-    "emplacamentos": 5,
-    "market_share": 0.35,
-    "total_segmento": 1445
+    "fabricante": "IVECO",
+    "modelo": "IVECO/TECTOR 24-280-CL",
+    "emplacamentos": 2,
+    "market_share": 0.13,
+    "total_segmento": 1515
    },
    {
     "posicao": 38,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ACTROS 2553S",
-    "emplacamentos": 5,
-    "market_share": 0.35,
-    "total_segmento": 1445
+    "fabricante": "AGRAL",
+    "modelo": "AGRALE/A18000 P8",
+    "emplacamentos": 2,
+    "market_share": 0.13,
+    "total_segmento": 1515
    },
    {
     "posicao": 39,
-    "fabricante": "DAF",
-    "modelo": "DAF/XF FTS 530",
-    "emplacamentos": 4,
-    "market_share": 0.28,
-    "total_segmento": 1445
+    "fabricante": "FOTON",
+    "modelo": "I/FOTON AUMAN D 1722A",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 40,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/P360 B6X4 XT CS",
-    "emplacamentos": 4,
-    "market_share": 0.28,
-    "total_segmento": 1445
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/LK 1414",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 41,
     "fabricante": "IVECO",
-    "modelo": "IVECO/S-WAY 480-4X2",
-    "emplacamentos": 3,
-    "market_share": 0.21,
-    "total_segmento": 1445
+    "modelo": "IVECO/TECTOR 24-320",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 42,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/R460 A6X2C",
-    "emplacamentos": 3,
-    "market_share": 0.21,
-    "total_segmento": 1445
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 2433",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 43,
     "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/AXOR 2545 S",
-    "emplacamentos": 3,
-    "market_share": 0.21,
-    "total_segmento": 1445
+    "modelo": "M.BENZ/ATEGO 1719 CE",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 44,
     "fabricante": "SCANIA",
-    "modelo": "SCANIA/R500 A6X2",
-    "emplacamentos": 3,
-    "market_share": 0.21,
-    "total_segmento": 1445
+    "modelo": "SCANIA/P280 B6X4D9 XT CS",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 45,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/G560 B8X4 XT CS",
-    "emplacamentos": 3,
-    "market_share": 0.21,
-    "total_segmento": 1445
+    "fabricante": "IVECO",
+    "modelo": "IVECO/TECTOR 17-320-CL",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 46,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/FH 460 4X2T",
-    "emplacamentos": 3,
-    "market_share": 0.21,
-    "total_segmento": 1445
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/P280 B6X4 XT CS",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 47,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/FM 500 8X4R",
-    "emplacamentos": 3,
-    "market_share": 0.21,
-    "total_segmento": 1445
+    "fabricante": "VW",
+    "modelo": "VW/18.260 MITREN B",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 48,
-    "fabricante": "VW",
-    "modelo": "VW/33.260 CRM 8X4",
-    "emplacamentos": 3,
-    "market_share": 0.21,
-    "total_segmento": 1445
+    "fabricante": "IVECO",
+    "modelo": "IVECO/TECTOR 17-280-CL",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 49,
     "fabricante": "VOLVO",
-    "modelo": "VOLVO/VM 360 4X2 R",
-    "emplacamentos": 2,
-    "market_share": 0.14,
-    "total_segmento": 1445
+    "modelo": "VOLVO/VM 270 4X2R",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 50,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/AXOR 2038S",
-    "emplacamentos": 2,
-    "market_share": 0.14,
-    "total_segmento": 1445
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/VM 290 8X2 R",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 51,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/FM 380 8X2 R",
-    "emplacamentos": 2,
-    "market_share": 0.14,
-    "total_segmento": 1445
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/LA 1418",
+    "emplacamentos": 1,
+    "market_share": 0.07,
+    "total_segmento": 1515
    },
    {
     "posicao": 52,
     "fabricante": "FOTON",
-    "modelo": "I/FOTON AUMAN D 2632 L",
-    "emplacamentos": 2,
-    "market_share": 0.14,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 53,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 3330CE",
+    "modelo": "I/FOTON AUMAN D 1830 AMT",
     "emplacamentos": 1,
     "market_share": 0.07,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 54,
-    "fabricante": "SCANIA",
-    "modelo": "I/SCANIA R420LA6X2HNA",
-    "emplacamentos": 1,
-    "market_share": 0.07,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 55,
-    "fabricante": "VW",
-    "modelo": "VW/25.480 CTM 6X2",
-    "emplacamentos": 1,
-    "market_share": 0.07,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 56,
-    "fabricante": "VW",
-    "modelo": "VW/32.380 CRC 6X4",
-    "emplacamentos": 1,
-    "market_share": 0.07,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 57,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/FM 540 6X4T",
-    "emplacamentos": 1,
-    "market_share": 0.07,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 58,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/AROCS 3351",
-    "emplacamentos": 1,
-    "market_share": 0.07,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 59,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 3330",
-    "emplacamentos": 1,
-    "market_share": 0.07,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 60,
-    "fabricante": "DAF",
-    "modelo": "DAF/XF FTS 530 SSC",
-    "emplacamentos": 1,
-    "market_share": 0.07,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 61,
-    "fabricante": "VW",
-    "modelo": "VW/33.480 CTM 6X4",
-    "emplacamentos": 1,
-    "market_share": 0.07,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 62,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/VM 360 8X4 R",
-    "emplacamentos": 1,
-    "market_share": 0.07,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 63,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/AROCS 3351S",
-    "emplacamentos": 1,
-    "market_share": 0.07,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 64,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ACTROS 2045S",
-    "emplacamentos": 1,
-    "market_share": 0.07,
-    "total_segmento": 1445
-   },
-   {
-    "posicao": 65,
-    "fabricante": "DAF",
-    "modelo": "DAF/CF FAC 360",
-    "emplacamentos": 1,
-    "market_share": 0.07,
-    "total_segmento": 1445
+    "total_segmento": 1515
    }
   ],
   "MEDIOS": [
@@ -1589,571 +1491,635 @@
     "posicao": 1,
     "fabricante": "VW",
     "modelo": "VW/DELIVERY 11.180",
-    "emplacamentos": 150,
-    "market_share": 31.38,
-    "total_segmento": 478
+    "emplacamentos": 146,
+    "market_share": 32.88,
+    "total_segmento": 444
    },
    {
     "posicao": 2,
     "fabricante": "VW",
     "modelo": "VW/14.210 CRM 4X2",
-    "emplacamentos": 78,
-    "market_share": 16.32,
-    "total_segmento": 478
+    "emplacamentos": 79,
+    "market_share": 17.79,
+    "total_segmento": 444
    },
    {
     "posicao": 3,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 11-190",
-    "emplacamentos": 42,
-    "market_share": 8.79,
-    "total_segmento": 478
-   },
-   {
-    "posicao": 4,
     "fabricante": "M.BENZ",
     "modelo": "M.BENZ/ACCELO 1117CE",
     "emplacamentos": 42,
-    "market_share": 8.79,
-    "total_segmento": 478
+    "market_share": 9.46,
+    "total_segmento": 444
+   },
+   {
+    "posicao": 4,
+    "fabricante": "FOTON",
+    "modelo": "FOTON/AUMARK S 1217A",
+    "emplacamentos": 37,
+    "market_share": 8.33,
+    "total_segmento": 444
    },
    {
     "posicao": 5,
-    "fabricante": "FOTON",
-    "modelo": "FOTON/AUMARK S 1217A",
-    "emplacamentos": 41,
-    "market_share": 8.58,
-    "total_segmento": 478
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ACCELO 1117",
+    "emplacamentos": 32,
+    "market_share": 7.21,
+    "total_segmento": 444
    },
    {
     "posicao": 6,
     "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ACCELO 1117",
-    "emplacamentos": 33,
-    "market_share": 6.9,
-    "total_segmento": 478
+    "modelo": "M.BENZ/ATEGO 1419 CL",
+    "emplacamentos": 31,
+    "market_share": 6.98,
+    "total_segmento": 444
    },
    {
     "posicao": 7,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 1419 CL",
-    "emplacamentos": 31,
-    "market_share": 6.49,
-    "total_segmento": 478
+    "fabricante": "IVECO",
+    "modelo": "IVECO/TECTOR 11-190",
+    "emplacamentos": 28,
+    "market_share": 6.31,
+    "total_segmento": 444
    },
    {
     "posicao": 8,
     "fabricante": "FOTON",
     "modelo": "I/FOTON AUMARK S 1217A",
     "emplacamentos": 16,
-    "market_share": 3.35,
-    "total_segmento": 478
+    "market_share": 3.6,
+    "total_segmento": 444
    },
    {
     "posicao": 9,
     "fabricante": "VW",
-    "modelo": "VW/DELIVERY 13.180",
+    "modelo": "VW/DELIVERY MTR 11.180 B",
     "emplacamentos": 12,
-    "market_share": 2.51,
-    "total_segmento": 478
+    "market_share": 2.7,
+    "total_segmento": 444
    },
    {
     "posicao": 10,
     "fabricante": "VW",
-    "modelo": "VW/DELIVERY MTR 11.180 B",
-    "emplacamentos": 12,
-    "market_share": 2.51,
-    "total_segmento": 478
+    "modelo": "VW/DELIVERY 13.180",
+    "emplacamentos": 6,
+    "market_share": 1.35,
+    "total_segmento": 444
    },
    {
     "posicao": 11,
     "fabricante": "VW",
     "modelo": "VW/DELIVERY 11.180 4X4",
-    "emplacamentos": 6,
-    "market_share": 1.26,
-    "total_segmento": 478
+    "emplacamentos": 5,
+    "market_share": 1.13,
+    "total_segmento": 444
    },
    {
     "posicao": 12,
     "fabricante": "M.BENZ",
     "modelo": "M.BENZ/ACCELO 1417CE",
     "emplacamentos": 5,
-    "market_share": 1.05,
-    "total_segmento": 478
+    "market_share": 1.13,
+    "total_segmento": 444
    },
    {
     "posicao": 13,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ACCELO 1117 CE",
-    "emplacamentos": 3,
-    "market_share": 0.63,
-    "total_segmento": 478
-   },
-   {
-    "posicao": 14,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ACCELO 1417 CE",
-    "emplacamentos": 2,
-    "market_share": 0.42,
-    "total_segmento": 478
-   },
-   {
-    "posicao": 15,
     "fabricante": "VW",
     "modelo": "VW/DELIVERY DPCE 11.180",
     "emplacamentos": 2,
-    "market_share": 0.42,
-    "total_segmento": 478
+    "market_share": 0.45,
+    "total_segmento": 444
    },
    {
-    "posicao": 16,
+    "posicao": 14,
     "fabricante": "IVECO",
     "modelo": "IVECO/TECTOR 11-190-A",
     "emplacamentos": 2,
-    "market_share": 0.42,
-    "total_segmento": 478
+    "market_share": 0.45,
+    "total_segmento": 444
    },
    {
-    "posicao": 17,
+    "posicao": 15,
     "fabricante": "M.BENZ",
     "modelo": "M.BENZ/ACCELO 1417",
     "emplacamentos": 1,
-    "market_share": 0.21,
-    "total_segmento": 478
+    "market_share": 0.23,
+    "total_segmento": 444
    }
   ],
-  "SEMIPESADOS": [
+  "EXTRAPESADOS": [
    {
     "posicao": 1,
-    "fabricante": "VW",
-    "modelo": "VW/26.260 CRM 6X2",
-    "emplacamentos": 247,
-    "market_share": 15.52,
-    "total_segmento": 1591
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/FH 540 6X4T",
+    "emplacamentos": 277,
+    "market_share": 21.24,
+    "total_segmento": 1304
    },
    {
     "posicao": 2,
-    "fabricante": "VW",
-    "modelo": "VW/17.210 CRM 4X2",
-    "emplacamentos": 163,
-    "market_share": 10.25,
-    "total_segmento": 1591
+    "fabricante": "DAF",
+    "modelo": "DAF/XF FTT 530",
+    "emplacamentos": 60,
+    "market_share": 4.6,
+    "total_segmento": 1304
    },
    {
     "posicao": 3,
-    "fabricante": "VW",
-    "modelo": "VW/18.260 CRM 4X2 4P",
-    "emplacamentos": 118,
-    "market_share": 7.42,
-    "total_segmento": 1591
+    "fabricante": "IVECO",
+    "modelo": "IVECO/S-WAY 480-6X2",
+    "emplacamentos": 57,
+    "market_share": 4.37,
+    "total_segmento": 1304
    },
    {
     "posicao": 4,
-    "fabricante": "VW",
-    "modelo": "VW/30.320 CRM 8X2",
-    "emplacamentos": 102,
-    "market_share": 6.41,
-    "total_segmento": 1591
+    "fabricante": "IVECO",
+    "modelo": "IVECO/S-WAY 540-6X4",
+    "emplacamentos": 56,
+    "market_share": 4.29,
+    "total_segmento": 1304
    },
    {
     "posicao": 5,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 24-280",
-    "emplacamentos": 88,
-    "market_share": 5.53,
-    "total_segmento": 1591
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/R560 A6X4",
+    "emplacamentos": 56,
+    "market_share": 4.29,
+    "total_segmento": 1304
    },
    {
     "posicao": 6,
-    "fabricante": "VW",
-    "modelo": "VW/26.320 CRM 6X2",
-    "emplacamentos": 83,
-    "market_share": 5.22,
-    "total_segmento": 1591
+    "fabricante": "IVECO",
+    "modelo": "IVECO/TECTOR 27-320",
+    "emplacamentos": 53,
+    "market_share": 4.06,
+    "total_segmento": 1304
    },
    {
     "posicao": 7,
     "fabricante": "VOLVO",
-    "modelo": "VOLVO/VM 290 6X2 R",
-    "emplacamentos": 74,
-    "market_share": 4.65,
-    "total_segmento": 1591
+    "modelo": "VOLVO/VM 360 8X2 R",
+    "emplacamentos": 52,
+    "market_share": 3.99,
+    "total_segmento": 1304
    },
    {
     "posicao": 8,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 2429",
-    "emplacamentos": 73,
-    "market_share": 4.59,
-    "total_segmento": 1591
+    "fabricante": "VW",
+    "modelo": "VW/29.530 MTM 6X4",
+    "emplacamentos": 49,
+    "market_share": 3.76,
+    "total_segmento": 1304
    },
    {
     "posicao": 9,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 15-210",
-    "emplacamentos": 66,
-    "market_share": 4.15,
-    "total_segmento": 1591
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/R460 A6X2",
+    "emplacamentos": 49,
+    "market_share": 3.76,
+    "total_segmento": 1304
    },
    {
     "posicao": 10,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/VM 290 6X4 R",
-    "emplacamentos": 63,
-    "market_share": 3.96,
-    "total_segmento": 1591
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/G460 A6X2L",
+    "emplacamentos": 40,
+    "market_share": 3.07,
+    "total_segmento": 1304
    },
    {
     "posicao": 11,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 2429CL",
-    "emplacamentos": 63,
-    "market_share": 3.96,
-    "total_segmento": 1591
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/R500 A6X4",
+    "emplacamentos": 39,
+    "market_share": 2.99,
+    "total_segmento": 1304
    },
    {
     "posicao": 12,
     "fabricante": "VW",
-    "modelo": "VW/DELIVERY 14.180",
-    "emplacamentos": 51,
-    "market_share": 3.21,
-    "total_segmento": 1591
+    "modelo": "VW/28.480 MTM 6X2 HD",
+    "emplacamentos": 39,
+    "market_share": 2.99,
+    "total_segmento": 1304
    },
    {
     "posicao": 13,
     "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 1719 CL",
-    "emplacamentos": 49,
-    "market_share": 3.08,
-    "total_segmento": 1591
+    "modelo": "M.BENZ/ACTROS 2653S",
+    "emplacamentos": 32,
+    "market_share": 2.45,
+    "total_segmento": 1304
    },
    {
     "posicao": 14,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/VM 290 4X2 R",
-    "emplacamentos": 42,
-    "market_share": 2.64,
-    "total_segmento": 1591
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/P320 B8X2",
+    "emplacamentos": 31,
+    "market_share": 2.38,
+    "total_segmento": 1304
    },
    {
     "posicao": 15,
-    "fabricante": "FOTON",
-    "modelo": "FOTON/AUMAN D 1722B",
-    "emplacamentos": 38,
-    "market_share": 2.39,
-    "total_segmento": 1591
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/FH 460 6X2T",
+    "emplacamentos": 29,
+    "market_share": 2.22,
+    "total_segmento": 1304
    },
    {
     "posicao": 16,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 17-210",
+    "fabricante": "VW",
+    "modelo": "VW/27.320 CRM 6X4",
     "emplacamentos": 28,
-    "market_share": 1.76,
-    "total_segmento": 1591
+    "market_share": 2.15,
+    "total_segmento": 1304
    },
    {
     "posicao": 17,
-    "fabricante": "FOTON",
-    "modelo": "I/FOTON AUMAN D 1722B",
-    "emplacamentos": 25,
-    "market_share": 1.57,
-    "total_segmento": 1591
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/R420 A6X2",
+    "emplacamentos": 27,
+    "market_share": 2.07,
+    "total_segmento": 1304
    },
    {
     "posicao": 18,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 3033CE",
-    "emplacamentos": 24,
-    "market_share": 1.51,
-    "total_segmento": 1591
+    "fabricante": "VW",
+    "modelo": "VW/31.320 CRM 6X4",
+    "emplacamentos": 26,
+    "market_share": 1.99,
+    "total_segmento": 1304
    },
    {
     "posicao": 19,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 2429CE",
-    "emplacamentos": 23,
-    "market_share": 1.45,
-    "total_segmento": 1591
+    "fabricante": "VW",
+    "modelo": "VW/20.480 CTM 4X2",
+    "emplacamentos": 24,
+    "market_share": 1.84,
+    "total_segmento": 1304
    },
    {
     "posicao": 20,
-    "fabricante": "VW",
-    "modelo": "VW/18.260 CRM 4X2",
-    "emplacamentos": 20,
-    "market_share": 1.26,
-    "total_segmento": 1591
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/VM 360 6X4 R",
+    "emplacamentos": 22,
+    "market_share": 1.69,
+    "total_segmento": 1304
    },
    {
     "posicao": 21,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 24-320-CL",
-    "emplacamentos": 19,
-    "market_share": 1.19,
-    "total_segmento": 1591
+    "fabricante": "VW",
+    "modelo": "VW/25.480 CTM 6X2 HD",
+    "emplacamentos": 21,
+    "market_share": 1.61,
+    "total_segmento": 1304
    },
    {
     "posicao": 22,
-    "fabricante": "VW",
-    "modelo": "VW/18.210 CRM 4X2",
-    "emplacamentos": 15,
-    "market_share": 0.94,
-    "total_segmento": 1591
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/FH 500 6X2T",
+    "emplacamentos": 18,
+    "market_share": 1.38,
+    "total_segmento": 1304
    },
    {
     "posicao": 23,
-    "fabricante": "DAF",
-    "modelo": "DAF/CF FAC 310",
-    "emplacamentos": 13,
-    "market_share": 0.82,
-    "total_segmento": 1591
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 2730",
+    "emplacamentos": 18,
+    "market_share": 1.38,
+    "total_segmento": 1304
    },
    {
     "posicao": 24,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 17-280",
-    "emplacamentos": 12,
-    "market_share": 0.75,
-    "total_segmento": 1591
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ACTROS 2548S",
+    "emplacamentos": 18,
+    "market_share": 1.38,
+    "total_segmento": 1304
    },
    {
     "posicao": 25,
-    "fabricante": "VW",
-    "modelo": "VW/18.320 CRM 4X2",
-    "emplacamentos": 11,
-    "market_share": 0.69,
-    "total_segmento": 1591
+    "fabricante": "DAF",
+    "modelo": "DAF/XF FTT 530 SSC",
+    "emplacamentos": 16,
+    "market_share": 1.23,
+    "total_segmento": 1304
    },
    {
     "posicao": 26,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 1733TRIEL B",
-    "emplacamentos": 11,
-    "market_share": 0.69,
-    "total_segmento": 1591
+    "fabricante": "DAF",
+    "modelo": "DAF/XF FTS 480",
+    "emplacamentos": 15,
+    "market_share": 1.15,
+    "total_segmento": 1304
    },
    {
     "posicao": 27,
-    "fabricante": "AGRAL",
-    "modelo": "AGRALE/A15000 P8",
-    "emplacamentos": 10,
-    "market_share": 0.63,
-    "total_segmento": 1591
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 3133CE",
+    "emplacamentos": 14,
+    "market_share": 1.07,
+    "total_segmento": 1304
    },
    {
     "posicao": 28,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 1726 CL",
-    "emplacamentos": 8,
-    "market_share": 0.5,
-    "total_segmento": 1591
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/FH 540 6X4T SUSP",
+    "emplacamentos": 14,
+    "market_share": 1.07,
+    "total_segmento": 1304
    },
    {
     "posicao": 29,
-    "fabricante": "VW",
-    "modelo": "VW/26.260 CRM 6X2 4P",
-    "emplacamentos": 7,
-    "market_share": 0.44,
-    "total_segmento": 1591
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/AXOR 2545S",
+    "emplacamentos": 13,
+    "market_share": 1.0,
+    "total_segmento": 1304
    },
    {
     "posicao": 30,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/P280 B6X2",
-    "emplacamentos": 5,
-    "market_share": 0.31,
-    "total_segmento": 1591
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/VM 360 6X2 R",
+    "emplacamentos": 12,
+    "market_share": 0.92,
+    "total_segmento": 1304
    },
    {
     "posicao": 31,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 31-320-CL",
-    "emplacamentos": 4,
-    "market_share": 0.25,
-    "total_segmento": 1591
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/VM 360 4X2 T",
+    "emplacamentos": 10,
+    "market_share": 0.77,
+    "total_segmento": 1304
    },
    {
     "posicao": 32,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 17-320C",
-    "emplacamentos": 4,
-    "market_share": 0.25,
-    "total_segmento": 1591
+    "fabricante": "VW",
+    "modelo": "VW/27.260 CRM 6X4",
+    "emplacamentos": 9,
+    "market_share": 0.69,
+    "total_segmento": 1304
    },
    {
     "posicao": 33,
     "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 2433CE",
-    "emplacamentos": 3,
-    "market_share": 0.19,
-    "total_segmento": 1591
+    "modelo": "M.BENZ/ATEGO 2730CE",
+    "emplacamentos": 8,
+    "market_share": 0.61,
+    "total_segmento": 1304
    },
    {
     "posicao": 34,
-    "fabricante": "DAF",
-    "modelo": "DAF/CF FAS 310",
-    "emplacamentos": 3,
-    "market_share": 0.19,
-    "total_segmento": 1591
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/R540 A6X4",
+    "emplacamentos": 7,
+    "market_share": 0.54,
+    "total_segmento": 1304
    },
    {
     "posicao": 35,
-    "fabricante": "FOTON",
-    "modelo": "FOTON/AUMAN D 1722A",
-    "emplacamentos": 3,
-    "market_share": 0.19,
-    "total_segmento": 1591
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ACTROS 2651S",
+    "emplacamentos": 5,
+    "market_share": 0.38,
+    "total_segmento": 1304
    },
    {
     "posicao": 36,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 17-280-CL",
-    "emplacamentos": 2,
-    "market_share": 0.13,
-    "total_segmento": 1591
+    "fabricante": "DAF",
+    "modelo": "DAF/XF FTS 480 SSC",
+    "emplacamentos": 5,
+    "market_share": 0.38,
+    "total_segmento": 1304
    },
    {
     "posicao": 37,
     "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 1726 CE",
-    "emplacamentos": 2,
-    "market_share": 0.13,
-    "total_segmento": 1591
+    "modelo": "M.BENZ/ACTROS 2553S",
+    "emplacamentos": 5,
+    "market_share": 0.38,
+    "total_segmento": 1304
    },
    {
     "posicao": 38,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 24-280-CL",
-    "emplacamentos": 2,
-    "market_share": 0.13,
-    "total_segmento": 1591
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/R450 A6X2",
+    "emplacamentos": 4,
+    "market_share": 0.31,
+    "total_segmento": 1304
    },
    {
     "posicao": 39,
-    "fabricante": "AGRAL",
-    "modelo": "AGRALE/A18000 P8",
-    "emplacamentos": 2,
-    "market_share": 0.13,
-    "total_segmento": 1591
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/P360 B6X4 XT CS",
+    "emplacamentos": 4,
+    "market_share": 0.31,
+    "total_segmento": 1304
    },
    {
     "posicao": 40,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 1730CE",
-    "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/R500 A6X2",
+    "emplacamentos": 3,
+    "market_share": 0.23,
+    "total_segmento": 1304
    },
    {
     "posicao": 41,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 1726CE",
-    "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "fabricante": "SCANIA",
+    "modelo": "SCANIA/G560 B8X4 XT CS",
+    "emplacamentos": 3,
+    "market_share": 0.23,
+    "total_segmento": 1304
    },
    {
     "posicao": 42,
-    "fabricante": "FOTON",
-    "modelo": "I/FOTON AUMAN D 1722A",
-    "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/FH 460 4X2T",
+    "emplacamentos": 3,
+    "market_share": 0.23,
+    "total_segmento": 1304
    },
    {
     "posicao": 43,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/LK 1414",
-    "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/FM 500 8X4R",
+    "emplacamentos": 3,
+    "market_share": 0.23,
+    "total_segmento": 1304
    },
    {
     "posicao": 44,
-    "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 24-320",
-    "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "fabricante": "VW",
+    "modelo": "VW/33.260 CRM 8X4",
+    "emplacamentos": 3,
+    "market_share": 0.23,
+    "total_segmento": 1304
    },
    {
     "posicao": 45,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 2433",
-    "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "fabricante": "VW",
+    "modelo": "VW/19.380 CTC 4X2",
+    "emplacamentos": 3,
+    "market_share": 0.23,
+    "total_segmento": 1304
    },
    {
     "posicao": 46,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ATEGO 1719 CE",
-    "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/VM 360 4X2 R",
+    "emplacamentos": 2,
+    "market_share": 0.15,
+    "total_segmento": 1304
    },
    {
     "posicao": 47,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/P280 B6X4D9 XT CS",
-    "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/AXOR 2038S",
+    "emplacamentos": 2,
+    "market_share": 0.15,
+    "total_segmento": 1304
    },
    {
     "posicao": 48,
     "fabricante": "IVECO",
-    "modelo": "IVECO/TECTOR 17-320-CL",
-    "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "modelo": "IVECO/S-WAY 480-4X2",
+    "emplacamentos": 2,
+    "market_share": 0.15,
+    "total_segmento": 1304
    },
    {
     "posicao": 49,
-    "fabricante": "SCANIA",
-    "modelo": "SCANIA/P280 B6X4 XT CS",
-    "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/FM 380 8X2 R",
+    "emplacamentos": 2,
+    "market_share": 0.15,
+    "total_segmento": 1304
    },
    {
     "posicao": 50,
-    "fabricante": "VW",
-    "modelo": "VW/18.260 MITREN B",
-    "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "fabricante": "FOTON",
+    "modelo": "I/FOTON AUMAN D 2632 L",
+    "emplacamentos": 2,
+    "market_share": 0.15,
+    "total_segmento": 1304
    },
    {
     "posicao": 51,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/VM 270 4X2R",
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 3330CE",
     "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "market_share": 0.08,
+    "total_segmento": 1304
    },
    {
     "posicao": 52,
-    "fabricante": "VOLVO",
-    "modelo": "VOLVO/VM 290 8X2 R",
+    "fabricante": "SCANIA",
+    "modelo": "I/SCANIA R420LA6X2HNA",
     "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "market_share": 0.08,
+    "total_segmento": 1304
    },
    {
     "posicao": 53,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/LA 1418",
+    "fabricante": "VW",
+    "modelo": "VW/25.480 CTM 6X2",
     "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "market_share": 0.08,
+    "total_segmento": 1304
    },
    {
     "posicao": 54,
-    "fabricante": "FOTON",
-    "modelo": "I/FOTON AUMAN D 1830 AMT",
+    "fabricante": "VW",
+    "modelo": "VW/32.380 CRC 6X4",
     "emplacamentos": 1,
-    "market_share": 0.06,
-    "total_segmento": 1591
+    "market_share": 0.08,
+    "total_segmento": 1304
+   },
+   {
+    "posicao": 55,
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/FM 540 6X4T",
+    "emplacamentos": 1,
+    "market_share": 0.08,
+    "total_segmento": 1304
+   },
+   {
+    "posicao": 56,
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/AROCS 3351",
+    "emplacamentos": 1,
+    "market_share": 0.08,
+    "total_segmento": 1304
+   },
+   {
+    "posicao": 57,
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ATEGO 3330",
+    "emplacamentos": 1,
+    "market_share": 0.08,
+    "total_segmento": 1304
+   },
+   {
+    "posicao": 58,
+    "fabricante": "DAF",
+    "modelo": "DAF/XF FTS 530 SSC",
+    "emplacamentos": 1,
+    "market_share": 0.08,
+    "total_segmento": 1304
+   },
+   {
+    "posicao": 59,
+    "fabricante": "VW",
+    "modelo": "VW/33.480 CTM 6X4",
+    "emplacamentos": 1,
+    "market_share": 0.08,
+    "total_segmento": 1304
+   },
+   {
+    "posicao": 60,
+    "fabricante": "VOLVO",
+    "modelo": "VOLVO/VM 360 8X4 R",
+    "emplacamentos": 1,
+    "market_share": 0.08,
+    "total_segmento": 1304
+   },
+   {
+    "posicao": 61,
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/AROCS 3351S",
+    "emplacamentos": 1,
+    "market_share": 0.08,
+    "total_segmento": 1304
+   },
+   {
+    "posicao": 62,
+    "fabricante": "M.BENZ",
+    "modelo": "M.BENZ/ACTROS 2045S",
+    "emplacamentos": 1,
+    "market_share": 0.08,
+    "total_segmento": 1304
+   },
+   {
+    "posicao": 63,
+    "fabricante": "DAF",
+    "modelo": "DAF/CF FAC 360",
+    "emplacamentos": 1,
+    "market_share": 0.08,
+    "total_segmento": 1304
+   },
+   {
+    "posicao": 64,
+    "fabricante": "DAF",
+    "modelo": "DAF/XF FTS 530",
+    "emplacamentos": 1,
+    "market_share": 0.08,
+    "total_segmento": 1304
    }
   ],
   "LEVES": [
@@ -2161,153 +2127,137 @@
     "posicao": 1,
     "fabricante": "VW",
     "modelo": "VW/DELIVERY 9.180",
-    "emplacamentos": 82,
-    "market_share": 37.1,
-    "total_segmento": 221
+    "emplacamentos": 79,
+    "market_share": 38.73,
+    "total_segmento": 204
    },
    {
     "posicao": 2,
     "fabricante": "M.BENZ",
     "modelo": "M.BENZ/ACCELO 817",
-    "emplacamentos": 65,
-    "market_share": 29.41,
-    "total_segmento": 221
+    "emplacamentos": 55,
+    "market_share": 26.96,
+    "total_segmento": 204
    },
    {
     "posicao": 3,
     "fabricante": "M.BENZ",
     "modelo": "M.BENZ/ACCELO 917",
     "emplacamentos": 21,
-    "market_share": 9.5,
-    "total_segmento": 221
+    "market_share": 10.29,
+    "total_segmento": 204
    },
    {
     "posicao": 4,
     "fabricante": "IVECO",
     "modelo": "IVECO/TECTOR 9-190",
     "emplacamentos": 14,
-    "market_share": 6.33,
-    "total_segmento": 221
+    "market_share": 6.86,
+    "total_segmento": 204
    },
    {
     "posicao": 5,
     "fabricante": "FOTON",
     "modelo": "I/FOTON AUMARK S 715",
-    "emplacamentos": 9,
-    "market_share": 4.07,
-    "total_segmento": 221
+    "emplacamentos": 8,
+    "market_share": 3.92,
+    "total_segmento": 204
    },
    {
     "posicao": 6,
     "fabricante": "FOTON",
     "modelo": "I/FOTON AUMARK S 916",
-    "emplacamentos": 9,
-    "market_share": 4.07,
-    "total_segmento": 221
+    "emplacamentos": 8,
+    "market_share": 3.92,
+    "total_segmento": 204
    },
    {
     "posicao": 7,
     "fabricante": "M.BENZ",
     "modelo": "M.BENZ/ACCELO 917CE",
     "emplacamentos": 8,
-    "market_share": 3.62,
-    "total_segmento": 221
+    "market_share": 3.92,
+    "total_segmento": 204
    },
    {
     "posicao": 8,
     "fabricante": "FOTON",
     "modelo": "I/FOTON IBLUE EV 6T",
     "emplacamentos": 2,
-    "market_share": 0.9,
-    "total_segmento": 221
+    "market_share": 0.98,
+    "total_segmento": 204
    },
    {
     "posicao": 9,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ACCELO 917 CE",
-    "emplacamentos": 1,
-    "market_share": 0.45,
-    "total_segmento": 221
-   },
-   {
-    "posicao": 10,
-    "fabricante": "M.BENZ",
-    "modelo": "M.BENZ/ACCELO 1017 CE",
-    "emplacamentos": 1,
-    "market_share": 0.45,
-    "total_segmento": 221
-   },
-   {
-    "posicao": 11,
     "fabricante": "VW",
     "modelo": "VW/6.170 DRF 4X2",
     "emplacamentos": 1,
-    "market_share": 0.45,
-    "total_segmento": 221
+    "market_share": 0.49,
+    "total_segmento": 204
    },
    {
-    "posicao": 12,
+    "posicao": 10,
     "fabricante": "HYUNDA",
     "modelo": "HYUNDAI/HD 80",
     "emplacamentos": 1,
-    "market_share": 0.45,
-    "total_segmento": 221
+    "market_share": 0.49,
+    "total_segmento": 204
+   },
+   {
+    "posicao": 11,
+    "fabricante": "FOTON",
+    "modelo": "I/FOTON AUMARK S 6.5",
+    "emplacamentos": 1,
+    "market_share": 0.49,
+    "total_segmento": 204
+   },
+   {
+    "posicao": 12,
+    "fabricante": "AGRAL",
+    "modelo": "AGRALE/A10000 P8",
+    "emplacamentos": 1,
+    "market_share": 0.49,
+    "total_segmento": 204
    },
    {
     "posicao": 13,
     "fabricante": "FOTON",
-    "modelo": "I/FOTON AUMARK S 6.5",
+    "modelo": "I/FOTON EAUMARK 9T",
     "emplacamentos": 1,
-    "market_share": 0.45,
-    "total_segmento": 221
+    "market_share": 0.49,
+    "total_segmento": 204
    },
    {
     "posicao": 14,
-    "fabricante": "AGRAL",
-    "modelo": "AGRALE/A10000 P8",
-    "emplacamentos": 1,
-    "market_share": 0.45,
-    "total_segmento": 221
-   },
-   {
-    "posicao": 15,
-    "fabricante": "FOTON",
-    "modelo": "I/FOTON EAUMARK 9T",
-    "emplacamentos": 1,
-    "market_share": 0.45,
-    "total_segmento": 221
-   },
-   {
-    "posicao": 16,
     "fabricante": "FOTON",
     "modelo": "FOTON/AUMARK S 916 PRO",
     "emplacamentos": 1,
-    "market_share": 0.45,
-    "total_segmento": 221
+    "market_share": 0.49,
+    "total_segmento": 204
    },
    {
-    "posicao": 17,
+    "posicao": 15,
     "fabricante": "HYUNDA",
     "modelo": "HYUNDAI/HD 78",
     "emplacamentos": 1,
-    "market_share": 0.45,
-    "total_segmento": 221
+    "market_share": 0.49,
+    "total_segmento": 204
    },
    {
-    "posicao": 18,
+    "posicao": 16,
     "fabricante": "FORD",
     "modelo": "I/FORD F450 KING RANCH",
     "emplacamentos": 1,
-    "market_share": 0.45,
-    "total_segmento": 221
+    "market_share": 0.49,
+    "total_segmento": 204
    },
    {
-    "posicao": 19,
+    "posicao": 17,
     "fabricante": "FOTON",
     "modelo": "FOTON/AUMARK S 715 PRO",
     "emplacamentos": 1,
-    "market_share": 0.45,
-    "total_segmento": 221
+    "market_share": 0.49,
+    "total_segmento": 204
    }
   ]
  }

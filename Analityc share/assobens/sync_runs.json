@@ -7192,5 +7192,45 @@
    "08:24:07 histórico de preços: 60 linhas novas/alteradas de 60 capturadas"
   ],
   "warnings": []
+ },
+ {
+  "id": "20261204-060340",
+  "started_at": "2026-12-04T06:03:40-03:00",
+  "trigger_type": "scheduler",
+  "executed_by": "sizervincio-cyber",
+  "source": "assobens",
+  "finished_at": "2026-12-04T06:05:28-03:00",
+  "status": "success",
+  "file_name": "0603_emplacamentos.xlsx",
+  "file_hash": "70575cd65332bf0baabf356662f25e1e71739be9f70819f0e34a33c31e6b6d6d",
+  "rows_downloaded": 3467,
+  "rows_valid": 3466,
+  "rows_imported": 29,
+  "rows_updated": 27,
+  "rows_rejected": 1,
+  "prices_updated": 60,
+  "rows_enriched": 27,
+  "error_message": null,
+  "duration_seconds": 108.9,
+  "steps": [
+   "06:03:47 tentativa 1/3",
+   "06:04:01 login concluído no portal",
+   "06:04:04 BI autenticado",
+   "06:04:25 download concluído: 0603_emplacamentos.xlsx",
+   "06:05:02 enriquecimento: 52 chassis sem proprietário · janela 2026-01-01 → 2026-12-04",
+   "06:05:20 download de enriquecimento concluído: 0603_enriquecimento.xlsx",
+   "06:05:20 arquivo lido: aba 'Export', 3467 linhas, 17 colunas mapeadas",
+   "06:05:21 normalização: {'validas': 3466, 'rejeitadas': 1, 'motivos': {'data inválida': 1}}",
+   "06:05:21 validação: nível ok, qualidade 75/100",
+   "06:05:21 upsert por CHASSI: 29 inseridos, 0 atualizados, 3437 iguais (matriz 27160)",
+   "06:05:22 enriquecimento: 3413 chassis de caminhões no relatório (0 de outros segmentos ignorados) · 0 inseridos · 27 atualizados/com proprietário · 3386 iguais · 0 ignorados",
+   "06:05:22 tração inferida: 0 pelo texto do modelo · 0 pela tabela manual · 7 pelo histórico do mesmo modelo · 10 sem tração",
+   "06:05:23 qualidade da matriz resultante: 100/100",
+   "06:05:28 matriz publicada (troca atômica; backup da anterior em storage)",
+   "06:05:28 KPIs: mercado 27160, MB 4120, share 15.17% (12m: 16.3%); Top 10 em 4 segmentos",
+   "06:05:28 conferência ASSOBENS × Torre: Total Mercado 3466/3467 (Δ1); Total Mercedes-Benz 565/565 (Δ0); Market Share MB (%) 16.3/16.3 (Δ0.0)",
+   "06:05:28 histórico de preços: 60 linhas novas/alteradas de 60 capturadas"
+  ],
+  "warnings": []
  }
 ]
